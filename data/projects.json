@@ -1,0 +1,139 @@
+
+[
+    {
+        "id": "case-management-system",
+        "slug": "case-management-system",
+        "title": "Case Management System",
+        "category": "Professional",
+        "organization": "University of South Carolina Upstate",
+        "role": "Power Platform Developer",
+        "status": "Developed",
+
+        "summary": "A Dynamics 365 solution that manages the full case lifecycle, including automated routing, status notifications, document management, and reporting.",
+
+        "overview": "An enterprise case management solution developed using Dynamics 365 and Microsoft Power Platform. The system provides a centralized environment for managing cases throughout their lifecycle, from initial submission to resolution.",
+
+        "challenge": "The solution needed to centralize case information, automate administrative processes, and provide visibility into case statuses while maintaining structured data relationships.",
+
+        "implementation": "The solution was built using Dynamics 365 and custom Dataverse tables. Power Automate supports automated case routing and status notifications, while Power Apps and JavaScript extend the solution's functionality.",
+
+        "features": [
+            "Full case lifecycle management",
+            "Custom Dataverse tables and relationships",
+            "Automated case routing",
+            "Automated status notifications",
+            "Document management",
+            "Reporting views",
+            "Centralized case records"
+        ],
+
+        "outcome": "Delivered an integrated case management solution combining structured data, business process automation, document management, and reporting.",
+
+        "technologies": [
+            "Dynamics 365",
+            "Dataverse",
+            "Power Automate",
+            "Power Apps",
+            "Azure",
+            "JavaScript"
+        ],
+
+        "cover_image": null,
+        "gallery": [],
+        "github_url": null,
+        "demo_url": null,
+
+        "featured": true,
+        "published": true,
+        "display_order": 1
+    },
+    {
+        "id": "asset-loaner-management",
+        "slug": "asset-loaner-management",
+        "title": "IT Asset & Loaner Management System",
+        "category": "Professional",
+        "organization": "University of South Carolina Upstate",
+        "role": "Power Platform Developer",
+        "status": "Developed",
+
+        "summary": "A canvas application managing over 2,000 Dataverse records with barcode and QR scanning, device checkout, overdue tracking, delegable queries, and generated PDF labels.",
+
+        "overview": "An enterprise canvas application developed to support university IT asset inventory and loaner device management. The application provides a centralized interface for tracking equipment, managing device checkouts, and accessing inventory information.",
+
+        "challenge": "The application needed to support an inventory exceeding 2,000 Dataverse records while providing reliable search and sorting. This required delegation-aware Power Fx patterns to prevent incomplete query results caused by non-delegable operations.",
+
+        "implementation": "The application was built using Microsoft Power Apps with Dataverse as its relational data source. Power Fx was used to implement application logic, configurable multi-column data grids, and delegable search and sorting patterns. Power Automate supported the broader solution.",
+
+        "features": [
+            "Barcode and QR scanning for device check-in and check-out",
+            "Inventory management using a Dataverse table exceeding 2,000 records",
+            "Configurable multi-column data grid",
+            "Delegation-aware search and sorting",
+            "Overdue device tracking",
+            "Banned-user enforcement",
+            "Generated PDF asset labels"
+        ],
+
+        "outcome": "Delivered a centralized application combining inventory management, loaner device tracking, barcode scanning, and asset label generation.",
+
+        "technologies": [
+            "Power Apps",
+            "Dataverse",
+            "Power Automate",
+            "Power Fx"
+        ],
+
+        "cover_image": null,
+        "gallery": [],
+        "github_url": null,
+        "demo_url": null,
+
+        "featured": true,
+        "published": true,
+        "display_order": 2
+    },
+    {
+        "id": "submission-review-workflow",
+        "slug": "submission-review-workflow",
+        "title": "Multi-Step Submission & Review Workflow",
+        "category": "Professional",
+        "organization": "University of South Carolina Upstate",
+        "role": "Power Platform Developer",
+        "status": "Developed",
+
+        "summary": "An end-to-end submission and approval workflow with document storage, stakeholder communication, structured SharePoint lists, and flow error handling.",
+
+        "overview": "An automated submission and review solution designed to manage multi-stage approval processes. The workflow connects Microsoft Forms, SharePoint, and Power Automate to coordinate submissions, document storage, reviews, and stakeholder communication.",
+
+        "challenge": "The process required coordinating multiple stages of review and approval while maintaining organized submission records, consistent communication, and reliable workflow execution.",
+
+        "implementation": "Microsoft Forms provides the submission interface, while structured SharePoint lists store submission information. Power Automate orchestrates the approval stages, document handling, stakeholder notifications, and error handling. Technical documentation supports ongoing maintenance and handoff.",
+
+        "features": [
+            "Microsoft Forms submission interface",
+            "Multi-stage approval workflows",
+            "Structured SharePoint list architecture",
+            "Automated stakeholder notifications",
+            "Document storage and organization",
+            "Flow error handling",
+            "Technical documentation and project handoff"
+        ],
+
+        "outcome": "Delivered an end-to-end automated submission and review process that connects data collection, approvals, document management, and stakeholder communication.",
+
+        "technologies": [
+            "Power Automate",
+            "SharePoint",
+            "Microsoft Forms"
+        ],
+
+        "cover_image": null,
+        "gallery": [],
+        "github_url": null,
+        "demo_url": null,
+
+        "featured": true,
+        "published": true,
+        "display_order": 3
+    }
+]

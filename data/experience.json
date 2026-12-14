@@ -1,0 +1,106 @@
+
+[
+    {
+        "id": "usc-upstate-developer",
+        "title": "Power Platform Developer",
+        "company": "University of South Carolina Upstate",
+        "location": "Spartanburg, SC",
+        "start_date": "Jan 2024",
+        "end_date": null,
+        "current": true,
+        "summary": "Develop and deploy enterprise applications across university departments, specializing in Power Platform, Dataverse architecture, business process automation, and custom development.",
+        "description": "Develop production applications and automated solutions across the university enterprise, managing the development lifecycle from data modeling and application logic through deployment, documentation, and handoff.",
+        "responsibilities": [
+            "Build Power Automate cloud flows for approvals, notifications, and scheduled data synchronization.",
+            "Design and deliver canvas and model-driven Power Apps using Microsoft Dataverse.",
+            "Own data models, table relationships, security roles, and Power Fx application logic.",
+            "Implement delegation-aware queries to support datasets exceeding standard Power Apps record limits.",
+            "Manage application lifecycle management across development, test, and production environments.",
+            "Configure solutions, environment variables, and connection references for repeatable deployments.",
+            "Integrate Dynamics 365 with Power Platform applications.",
+            "Develop custom SPFx web parts using TypeScript where low-code solutions cannot meet requirements.",
+            "Lead and mentor student developers, review builds, and establish shared development standards.",
+            "Create technical documentation and handoff materials to support long-term maintainability."
+        ],
+        "achievements": [
+            "Promoted from student employee to part-time staff after graduation.",
+            "Delivered production applications across multiple university departments.",
+            "Established shared development and documentation standards for student developers."
+        ],
+        "technologies": [
+            "Power Apps",
+            "Power Automate",
+            "Dataverse",
+            "Power Fx",
+            "Dynamics 365",
+            "Power Pages",
+            "SPFx",
+            "TypeScript",
+            "JavaScript",
+            "ALM"
+        ],
+        "related_projects": [
+            "case-management-system",
+            "asset-loaner-management",
+            "submission-review-workflow"
+        ],
+        "published": true,
+        "featured": true,
+        "display_order": 1
+    },
+    {
+        "id": "spartan-software-intern",
+        "title": "Software Intern",
+        "company": "Spartan Technology Solutions",
+        "location": "Spartanburg, SC",
+        "start_date": "Sep 2023",
+        "end_date": "Jan 2024",
+        "current": false,
+        "summary": "Developed and tested client-facing document templates and assisted in migrating legacy client data into a custom software system.",
+        "description": "Supported software development and quality assurance through document template design, functionality testing, and client data migration.",
+        "responsibilities": [
+            "Design client-facing document templates using proprietary merge-field syntax.",
+            "Test document templates for functionality, accuracy, and compliance.",
+            "Assist in migrating legacy client data into a custom-built software system."
+        ],
+        "achievements": [],
+        "technologies": [
+            "Software Testing",
+            "Data Migration",
+            "Template Development",
+            "Quality Assurance"
+        ],
+        "related_projects": [],
+        "published": true,
+        "featured": true,
+        "display_order": 2
+    },
+    {
+        "id": "usc-upstate-helpdesk",
+        "title": "IT Helpdesk Technician",
+        "company": "University of South Carolina Upstate",
+        "location": "Spartanburg, SC",
+        "start_date": "Aug 2022",
+        "end_date": "May 2024",
+        "current": false,
+        "summary": "Provided technical support to university students, faculty, and staff, including device configuration and employee onboarding.",
+        "description": "Supported the university community through technical troubleshooting, device management, and hardware preparation.",
+        "responsibilities": [
+            "Provide technical support through phone, email, and in-person assistance.",
+            "Support students, faculty, and staff with technology-related issues.",
+            "Reimage and configure loaner devices.",
+            "Prepare hardware for new employee onboarding."
+        ],
+        "achievements": [],
+        "technologies": [
+            "Technical Support",
+            "Troubleshooting",
+            "Hardware Configuration",
+            "Device Management"
+        ],
+        "related_projects": [],
+        "published": true,
+        "featured": true,
+        "display_order": 3
+    }
+]

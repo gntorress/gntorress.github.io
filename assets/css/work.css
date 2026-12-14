@@ -1,0 +1,336 @@
+
+/* ==========================================================
+   PAGE INTRODUCTION
+========================================================== */
+
+.work-intro {
+    padding-top: 96px;
+    padding-bottom: 48px;
+}
+
+.work-intro h1 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+
+    margin-bottom: 24px;
+}
+
+.work-intro p {
+    max-width: 720px;
+
+    font-size: 1.1rem;
+    line-height: 1.8;
+
+    color: var(--text-secondary);
+}
+
+
+/* Introduction tags */
+
+.work-intro-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px 24px;
+    margin-top: 28px;
+}
+
+.work-intro-tags span {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+
+    color: var(--accent-light);
+}
+
+.work-intro-tags span::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 5px;
+    height: 5px;
+
+    margin-right: 10px;
+
+    background: var(--accent-light);
+    border-radius: 50%;
+
+    vertical-align: middle;
+}
+
+
+/* ==========================================================
+   PROJECT LIBRARY
+========================================================== */
+
+.project-library {
+    padding-top: 0;
+    padding-bottom: 96px;
+
+    min-height: 400px;
+}
+
+
+/* ==========================================================
+   PROJECT CONTROLS
+========================================================== */
+
+.project-controls {
+    padding-block: 24px;
+
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.search-row {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.search-field,
+.technology-field {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.filter-label {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+}
+
+
+/* Search and dropdown */
+
+#project-search,
+#technology-filter {
+    width: 100%;
+    min-width: 0;
+
+    padding: 13px 16px;
+
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+
+    font-size: 0.9rem;
+
+    transition: border-color var(--transition);
+}
+
+#project-search::placeholder {
+    color: var(--text-secondary);
+}
+
+#project-search:hover,
+#technology-filter:hover {
+    border-color: var(--accent);
+}
+
+#project-search:focus,
+#technology-filter:focus {
+    border-color: var(--accent-light);
+}
+
+#technology-filter {
+    cursor: pointer;
+    color-scheme: dark;
+}
+
+
+/* ==========================================================
+   CATEGORY FILTERS
+========================================================== */
+
+.category-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+.filter-btn {
+    padding: 9px 16px;
+
+    background: transparent;
+    color: var(--text-secondary);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+
+    font-size: 0.8rem;
+    font-weight: 500;
+
+    transition: var(--transition);
+}
+
+.filter-btn:hover {
+    color: var(--accent-light);
+    border-color: var(--accent-light);
+}
+
+.filter-btn.active {
+    background: var(--accent-light);
+    color: var(--bg-primary);
+
+    border-color: var(--accent-light);
+}
+
+.reset-btn {
+    padding: 8px 0;
+
+    background: transparent;
+    border: none;
+
+    color: var(--text-secondary);
+
+    font-size: 0.8rem;
+}
+
+.reset-btn:hover {
+    color: var(--accent-light);
+    text-decoration: underline;
+}
+
+
+/* ==========================================================
+   PROJECT RESULTS
+========================================================== */
+
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-block: 24px;
+}
+
+#project-count {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+
+    color: var(--text-secondary);
+}
+
+
+/* Desktop project grid */
+
+.project-library .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+.project-library .project-card {
+    min-height: 260px;
+}
+
+
+/* ==========================================================
+   CONTACT CALLOUT
+========================================================== */
+
+.work-contact {
+    text-align: center;
+}
+
+.work-contact p {
+    max-width: 600px;
+
+    margin: 20px auto 28px;
+
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 1000px) {
+
+    .project-library .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .work-intro {
+        padding-top: 56px;
+        padding-bottom: 32px;
+    }
+
+    .work-intro h1 {
+        font-size: clamp(2.3rem, 9vw, 3.2rem);
+    }
+
+    .work-intro p {
+        font-size: 1rem;
+    }
+
+    .work-intro-tags {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .project-library {
+        padding-bottom: 48px;
+    }
+
+    .search-row {
+        grid-template-columns: 1fr;
+    }
+
+    .category-row {
+        align-items: flex-start;
+    }
+
+    .filter-btn {
+        font-size: 0.75rem;
+        padding: 8px 12px;
+    }
+
+    .project-library .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-library .project-card {
+        min-height: auto;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .filter-btn,
+    #project-search,
+    #technology-filter {
+        transition: none;
+    }
+
+}
