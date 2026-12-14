@@ -41,21 +41,15 @@
           <input type="text" name="Name" placeholder="Your name" required />
           <input type="email" name="Email" placeholder="Your email" required />
 
-          <!-- Dropdown menu -->
-          <select id="dropdownMenu" name="dropdownMenu" required>
-            <option value="" disabled selected hidden>What would you like to contact me about?</option>
-            <option value="internship">Internship Opportunity</option>
-            <option value="job-offer">Job Opportunity</option>
-            <option value="freelance-work">Freelance Work</option>
-            <option value="question">Questions</option>
-            <option value="other">Just to say hi!</option>
-          </select>
-
-          <!-- Honeypot (hidden from humans; visible to bots) -->
-          <div aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;">
-            <label for="website">Leave this field empty</label>
-            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
-          </div>
+                    <!-- Dropdown menu -->
+                    <select id="dropdownMenu" name="dropdownMenu" required>
+                        <option value="" disabled selected hidden>What would you like to contact me about?</option>
+                        <option value="internship">Internship Opportunity</option>
+                        <option value="job-offer">Job Opportunity</option>
+                        <option value="freelance-work">Freelance Work</option>
+                        <option value="question">Questions</option>
+                        <option value="other">Just to say hi!</option>
+                    </select>
 
           <textarea name="Message" rows="6" placeholder="Your message here"></textarea>
           <button type="submit" class="btn btn2" id="submitBtn">Submit</button>
@@ -68,81 +62,24 @@
 
 <!-- -----------Javascript----------- -->
 <script>
-  // ====== CONFIG ======
-  const scriptURL = 'https://script.google.com/macros/s/AKfycbzKWEYbJOXSRo6elcUSWjkbT2TVF3lFiCTzkACLQhyuVsXQzl-zZwfLRgnAimwvepG86g/exec';
+const scriptURL = 'https://script.google.com/macros/s/AKfycbzz4uTj1SfPxk44DH8EdhrSqRLFuwMBvTJRvkIs9owhvceZ_drM1VhpxRZC4qfEM0u0FA/exec';
+const form = document.forms['submit-to-google-sheet'];
+const msg = document.getElementById("msg");
 
-  // ====== ELEMENTS ======
-  const form = document.forms['submit-to-google-sheet'];
-  const msg = document.getElementById('msg');
-  const submitBtn = document.getElementById('submitBtn');
-
-  // Track time on page to block instant bot submits
-  const firstSeen = Date.now();
-
-  // Helper: show message
-  function showMessage(text, ok = true) {
-    msg.style.display = 'inline';
-    msg.style.color = ok ? '#7CFC00' : '#ff6b6b';
-    msg.textContent = text;
-    setTimeout(() => { msg.style.display = 'none'; msg.textContent = ''; }, 5000);
-  }
-
-  // Basic spam/content checks
-  function looksSpammy(text) {
-    const links = (text.match(/https?:\/\//gi) || []).length;
-    const badPhrases = [/crypto/i, /loan/i, /forex/i, /adult/i, /seo backlinks?/i];
-    if (links > 3) return true;
-    return badPhrases.some(r => r.test(text));
-  }
-
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-
-    // Disable button to prevent double submits
-    submitBtn.disabled = true;
-
-    // Honeypot
-    const honey = form.querySelector('#website');
-    if (honey && honey.value.trim() !== '') {
-      submitBtn.disabled = false;
-      return; // likely bot
-    }
-
-    // Time-on-page (>= 5s)
-    const elapsed = Date.now() - firstSeen;
-    if (elapsed < 5000) {
-      submitBtn.disabled = false;
-      return;
-    }
-
-    // Required/quality checks
-    const topic = form.querySelector('select[name="dropdownMenu"]')?.value || '';
-    const message = form.querySelector('textarea[name="Message"]')?.value || '';
-    if (!topic) { submitBtn.disabled = false; return; }
-    if (message.trim().length < 20 || message.trim().length > 3000 || looksSpammy(message)) {
-      submitBtn.disabled = false;
-      return;
-    }
-
-    // Submit
-    const fd = new FormData(form);
-    try {
-      const res = await fetch(scriptURL, { method: 'POST', body: fd });
-      const text = (await res.text()).trim().toLowerCase();
-
-      if (text === 'ok' || text === 'success') {
-        showMessage('Your message has been sent! Thank you for contacting me!', true);
-        form.reset();
-      } else {
-        showMessage('Sorry—your message could not be sent. Please try again.', false);
-      }
-    } catch (err) {
-      console.error('Error!', err);
-      showMessage('Network error—please try again.', false);
-    } finally {
-      submitBtn.disabled = false;
-    }
-  });
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+    .then(response => {
+      msg.style.display = "inline"; // Show the message
+      msg.innerHTML = "Your message has been sent! Thank you for contacting me!";
+      setTimeout(function() {
+        msg.style.display = "none"; // Hide it after 5 seconds
+        msg.innerHTML = "";
+      }, 5000);
+      form.reset();
+    })
+    .catch(error => console.error('Error!', error.message));
+});
 </script>
 <script src="functions.js"></script>
 </body>
