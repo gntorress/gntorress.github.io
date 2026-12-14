@@ -1,62 +1,297 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/969b364b0b.js" crossorigin="anonymous"></script>
+
+    <title>Gabriella Torres-Santiago | Developer</title>
+
+    <meta name="description" content="Computer Science graduate and developer specializing in business applications, automation, and web development.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
+
 <body>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <a href="index.html">
-  <img src="images/logo.png" class="logo" alt="Logo"></a>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="games.html">Games</a></li>
-                </ul>
-            </nav>
-            <div class="header-text">
-                <h1>Hello, I'm <span id="typed-text"></span></h1>
-                <br><p>from Greer, South Carolina</p>
-            </div>            
+
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- ==================== NAVIGATION ==================== -->
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="index.html" class="logo" aria-label="Homepage">
+                GT<span>.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="projects.html">Work</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="games.html">Playground</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="gtorress_Resume_25.pdf"
+               class="btn btn-secondary nav-resume"
+               id="resume-link"
+               target="_blank"
+               rel="noopener">
+                Résumé ↗
+            </a>
+
+        </nav>
+    </header>
+
+
+    <main id="main-content">
+
+        <!-- ==================== HERO ==================== -->
+
+        <section class="hero container">
+
+            <div class="availability" id="availability">
+                <span class="status-dot"></span>
+                Open to opportunities
+            </div>
+
+            <h1 aria-label="Hello, I'm Gabriella Torres-Santiago">
+                Hello, I'm
+
+                <span class="name-wrapper" aria-hidden="true">
+                    <span class="name-placeholder">
+                        Gabriella Torres-Santiago
+                    </span>
+
+                    <span class="name" id="typed-name">
+                        Gabriella Torres-Santiago
+                    </span>
+                </span>
+            </h1>
+
+            <h2 id="hero-title">
+                Developer. Designer. Problem solver.
+            </h2>
+
+            <p class="hero-description" id="hero-description">
+                I build thoughtful digital experiences,
+                business applications, and automated solutions
+                that make everyday processes simpler.
+            </p>
+
+            <div class="hero-actions">
+                <a href="projects.html" class="btn btn-primary">
+                    Explore my work ↗
+                </a>
+
+                <a href="contact.html" class="btn btn-secondary">
+                    Get in touch
+                </a>
+            </div>
+
+            <div class="hero-details" id="hero-details">
+                South Carolina, USA
+                <span>/</span>
+                Computer Science Graduate
+            </div>
+
+        </section>
+
+
+        <!-- ==================== FEATURED WORK ==================== -->
+
+        <section class="section container" id="work">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">
+                        01 / Selected Work
+                    </span>
+
+                    <h2>Featured projects</h2>
+
+                    <p>
+                        A selection of my professional,
+                        personal, and academic work.
+                    </p>
+                </div>
+
+                <a href="projects.html" class="text-link">
+                    View all projects ↗
+                </a>
+            </div>
+
+            <!-- Future dynamic project cards -->
+            <div class="project-grid" id="featured-projects">
+
+                <div class="empty-state">
+                    <p>Explore my existing work on the Projects page.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== ABOUT ==================== -->
+
+        <section class="section container" id="about">
+
+            <span class="section-label">
+                02 / About Me
+            </span>
+
+            <div class="about-grid">
+
+                <div>
+                    <h2>
+                        Where creativity meets
+                        <span class="accent-text">technology.</span>
+                    </h2>
+                </div>
+
+                <div class="about-content">
+
+                    <p id="about-summary">
+                        I'm a Computer Science graduate with
+                        professional experience developing business
+                        applications, automated workflows, and
+                        digital tools.
+                    </p>
+
+                    <p>
+                        With a background in both technology and
+                        creative writing, I'm interested in building
+                        applications that are functional, intuitive,
+                        and thoughtfully designed.
+                    </p>
+
+                    <!-- Future dynamic skills -->
+                    <div class="skills-list" id="featured-skills">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SharePoint</span>
+                        <span class="skill-tag">Power Platform</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+
+                    <a href="about.html" class="text-link">
+                        More about me ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== PLAYGROUND ==================== -->
+
+        <section class="section container" id="playground">
+
+            <div class="playground-card">
+
+                <span class="section-label">
+                    03 / The Playground
+                </span>
+
+                <h2>Always building something.</h2>
+
+                <p id="playground-description">
+                    A collection of games, experiments, creative
+                    coding projects, and ideas brought to life
+                    through code.
+                </p>
+
+                <a href="games.html" class="btn btn-secondary">
+                    Explore the playground ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== CONTACT ==================== -->
+
+        <section class="section contact-section container" id="contact">
+
+            <span class="section-label">
+                04 / Contact
+            </span>
+
+            <h2>Let's build something together.</h2>
+
+            <p id="contact-description">
+                I'm open to new opportunities, collaborations,
+                and conversations about technology and development.
+            </p>
+
+            <a href="contact.html" class="btn btn-primary">
+                Get in touch ↗
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content container">
+
+            <div>
+                <a href="index.html" class="logo">
+                    GT<span>.</span>
+                </a>
+
+                <p>
+                    Designed and developed by
+                    Gabriella Torres-Santiago.
+                </p>
+
+                <p>
+                    &copy; <span id="current-year">2026</span>
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/gntorress"
+                   target="_blank"
+                   rel="noopener">
+                    GitHub ↗
+                </a>
+
+                <a href="contact.html">Contact ↗</a>
+
+                <a href="#main-content">Back to top ↑</a>
+
+            </div>
+
         </div>
-    </div>
 
-<!-- -----------Javascript----------- -->
-<script>
-// Typewriter functionality
-const text = "Gabriella Torres-Santiago!";
-const speed = 65;
+    </footer>
 
-function typeWriter(text, i, fnCallback) {
-    if (i < text.length) {
-        // Add next character to the typed text span
-        document.getElementById("typed-text").innerHTML += text.charAt(i);
-        i++;
-        // Wait before typing the next character
-        setTimeout(function () {
-            typeWriter(text, i, fnCallback);
-        }, speed);
-     } else if (fnCallback) {
-        // Call callback function after text has been fully typed
-        fnCallback();
-    }
-}
 
-// Start the typing effect
-document.addEventListener('DOMContentLoaded', function () {
-    typeWriter(text, 0, function () {
-        console.log("Typing effect completed.");
-    });
-});
-</script>
+    <!-- JavaScript -->
+    <script src="assets/js/typing.js" defer></script>
+    <script type="module" src="assets/js/main.js"></script>
 
 </body>
 </html>

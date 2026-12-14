@@ -1,0 +1,180 @@
+
+/* ==================== HERO ==================== */
+
+.hero {
+    min-height: 78vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.availability {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent-light);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--accent-light);
+    border-radius: 50%;
+    box-shadow: 0 0 12px rgba(163, 196, 160, 0.3);
+}
+
+.hero h1 {
+    width: 100%;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1.15;
+    margin-bottom: 24px;
+}
+
+.name-wrapper {
+    display: grid;
+    color: var(--accent-light);
+}
+
+.name,
+.name-placeholder {
+    grid-area: 1 / 1;
+    overflow-wrap: anywhere;
+    padding-right: 0.35em;
+}
+
+.name-placeholder {
+    visibility: hidden;
+}
+
+.hero h2 {
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.hero-description {
+    max-width: 650px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.hero-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 40px;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+}
+
+.hero-details span {
+    color: var(--accent-light);
+}
+
+
+/* ==================== TYPING ANIMATION ==================== */
+
+.typing-cursor::after {
+    content: "";
+    display: inline-block;
+    width: 3px;
+    height: 0.8em;
+    margin-left: 5px;
+    background: var(--accent-light);
+    animation: cursor-blink 0.8s step-end infinite;
+}
+
+@keyframes cursor-blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+
+/* ==================== ABOUT ==================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 64px;
+    align-items: start;
+}
+
+.about-content p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+
+/* ==================== PLAYGROUND ==================== */
+
+.playground-card {
+    padding: 48px;
+    background: linear-gradient(
+        135deg,
+        var(--bg-card),
+        var(--bg-primary)
+    );
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+.playground-card p {
+    max-width: 600px;
+    color: var(--text-secondary);
+    margin-block: 20px 28px;
+}
+
+
+/* ==================== CONTACT ==================== */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-section p {
+    max-width: 580px;
+    margin: 20px auto 32px;
+    color: var(--text-secondary);
+}
+
+
+/* ==================== REDUCED MOTION ==================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .typing-cursor::after {
+        animation: none;
+    }
+
+    .btn,
+    .project-card {
+        transition: none;
+    }
+
+    .btn:hover,
+    .project-card:hover {
+        transform: none;
+    }
+
+}
