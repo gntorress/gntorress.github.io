@@ -1,0 +1,23 @@
+
+[
+    {
+        "id": "usc-upstate-computer-science",
+        "institution": "University of South Carolina Upstate",
+        "location": "Spartanburg, SC",
+        "degree": "Bachelor of Science in Computer Science",
+        "minor": "Creative Writing",
+        "graduation_date": "May 2025",
+        "description": "A foundation in computer science, software development, computational problem-solving, and creative communication.",
+        "coursework": [
+            "Software Engineering",
+            "Design & Analysis of Algorithms",
+            "Operating Systems",
+            "Programming Language Structures",
+            "Web Design",
+            "Applied Cryptography",
+            "Networks & Security"
+        ],
+        "published": true,
+        "display_order": 1
+    }
+]

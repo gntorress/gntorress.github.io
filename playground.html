@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Playground | Gabriella Torres-Santiago</title>
+
+    <meta name="description"
+        content="Creative coding experiments, interactive JavaScript games, and personal development projects.">
+
+    <!-- ==================== GOOGLE FONTS ==================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- ==================== STYLESHEETS ==================== -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/playground.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+
+        Skip to content
+
+    </a>
+
+
+    <!-- ==================== NAVIGATION ==================== -->
+
+    <header class="header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="index.html" class="logo" aria-label="Homepage">
+
+                GT<span>.</span>
+
+            </a>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="projects.html">Work</a>
+                </li>
+
+                <li>
+                    <a href="experience.html">Experience</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="playground.html" aria-current="page">
+
+                        Playground
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+            <a href="assets/documents/gtorres_resume_26.pdf"
+                class="btn btn-secondary nav-resume"
+                id="resume-link"
+                target="_blank"
+                rel="noopener">
+
+                Résumé ↗
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+
+    <main id="main-content">
+
+
+        <!-- ==================== INTRODUCTION ==================== -->
+
+        <section class="lab-intro container">
+
+            <div class="lab-intro-layout">
+
+
+                <!-- Introduction content -->
+
+                <div class="lab-intro-content">
+
+                    <span class="section-label">
+
+                        Portfolio / Creative Lab
+
+                    </span>
+
+                    <h1>
+
+                        Code outside the lines<span class="accent-text">.</span>
+
+                    </h1>
+
+                    <p id="lab-description">
+
+                        A space for experimentation, creative coding,
+                        and ideas that don't necessarily need a
+                        business requirement.
+
+                    </p>
+
+                    <p id="lab-secondary-description">
+
+                        Here, I explore new technologies, build
+                        interactive experiences, and create things
+                        simply because I enjoy making them.
+
+                    </p>
+
+                    <a href="#experiments" class="btn btn-primary">
+
+                        Explore experiments ↓
+
+                    </a>
+
+                </div>
+
+
+                <!-- ==================== DECORATIVE CODE WINDOW ==================== -->
+
+                <div class="code-window" aria-hidden="true">
+
+                    <div class="code-window-header">
+
+                        <div class="window-dots">
+
+                            <span></span>
+
+                            <span></span>
+
+                            <span></span>
+
+                        </div>
+
+                        <span>playground.js</span>
+
+                    </div>
+
+
+                    <div class="code-window-body">
+
+                        <div class="code-comment">
+
+                            // Stay curious.
+
+                        </div>
+
+                        <div>
+
+                            <span class="code-keyword">while</span>
+                            (curious) {
+
+                        </div>
+
+                        <div class="code-indent">
+
+                            <span class="code-function">learn</span>();
+
+                        </div>
+
+                        <div class="code-indent">
+
+                            <span class="code-function">experiment</span>();
+
+                        </div>
+
+                        <div class="code-indent">
+
+                            <span class="code-function">build</span>();
+
+                        </div>
+
+                        <div>}</div>
+
+                        <div class="code-cursor"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== INTERACTIVE EXPERIMENTS ==================== -->
+
+        <section class="section container" id="experiments">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+
+                        01 / Interactive Experiments
+
+                    </span>
+
+                    <h2>Made for the fun of it.</h2>
+
+                    <p>
+
+                        Play, explore, and interact with my
+                        creative development projects.
+
+                    </p>
+
+                </div>
+
+                <a href="games.html" class="text-link">
+
+                    Visit the arcade ↗
+
+                </a>
+
+            </div>
+
+
+            <!--
+                Experiment cards are generated dynamically.
+
+                Data source:
+                data/playground.json
+
+                Data retrieval:
+                assets/js/data-service.js
+
+                Rendering:
+                assets/js/playground.js
+
+                Future CMS:
+                Experiments will be managed through /admin/.
+            -->
+
+            <div class="experiment-grid"
+                id="playground-grid"
+                aria-busy="true">
+
+                <div class="empty-state">
+
+                    Loading experiments...
+
+                </div>
+
+            </div>
+
+
+            <!-- JavaScript fallback -->
+
+            <noscript>
+
+                <p>
+
+                    JavaScript is required to display experiments.
+
+                    <a href="games.html" class="text-link">
+
+                        Visit the arcade ↗
+
+                    </a>
+
+                </p>
+
+            </noscript>
+
+        </section>
+
+
+        <!-- ==================== FUTURE EXPERIMENTS ==================== -->
+
+        <section class="section container" id="future-experiments">
+
+            <span class="section-label">
+
+                02 / In the Lab
+
+            </span>
+
+            <h2>Always exploring.</h2>
+
+
+            <div class="lab-future-card">
+
+                <span class="lab-status">
+
+                    <span class="lab-status-dot"></span>
+
+                    Experimenting
+
+                </span>
+
+                <h3>More experiments coming soon.</h3>
+
+                <p id="future-experiments-description">
+
+                    I'm continuing to explore web applications,
+                    interactive interfaces, creative coding,
+                    and full-stack development.
+
+                    This space will grow alongside my skills
+                    and curiosity.
+
+                </p>
+
+                <div class="skills-list">
+
+                    <span class="skill-tag">Web Applications</span>
+
+                    <span class="skill-tag">UI Design</span>
+
+                    <span class="skill-tag">Creative Coding</span>
+
+                    <span class="skill-tag">Full-Stack Development</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== PROFESSIONAL WORK ==================== -->
+
+        <section class="section container lab-contact">
+
+            <span class="section-label">
+
+                03 / Beyond the Lab
+
+            </span>
+
+            <h2>Curiosity meets real-world development.</h2>
+
+            <p>
+
+                Explore my professional projects to see how
+                I apply my technical skills to enterprise
+                applications and business solutions.
+
+            </p>
+
+            <a href="projects.html" class="btn btn-primary">
+
+                View professional work ↗
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content container">
+
+            <div>
+
+                <a href="index.html"
+                    class="logo"
+                    aria-label="Homepage">
+
+                    GT<span>.</span>
+
+                </a>
+
+                <p>
+
+                    Designed and developed by
+                    Gabriella Torres-Santiago.
+
+                </p>
+
+                <p>
+
+                    &copy; <span id="current-year">2026</span>
+                    Gabriella Torres-Santiago
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="https://github.com/gntorress"
+                    target="_blank"
+                    rel="noopener">
+
+                    GitHub ↗
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/gntorress/"
+                    target="_blank"
+                    rel="noopener">
+
+                    LinkedIn ↗
+
+                </a>
+
+                <a href="contact.html">
+
+                    Contact ↗
+
+                </a>
+
+                <a href="#main-content">
+
+                    Back to top ↑
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script type="module" src="assets/js/main.js"></script>
+
+    <script type="module" src="assets/js/playground.js"></script>
+
+</body>
+
+</html>

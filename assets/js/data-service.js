@@ -61,3 +61,68 @@ export async function getFeaturedExperience() {
     return experience.filter(job => job.featured);
 
 }
+
+
+/* ==========================================================
+   ABOUT PAGE DATA
+========================================================== */
+
+async function getPublishedContent(filename) {
+
+    const items = await fetchData(filename);
+
+    return items
+        .filter(item => item.published)
+        .sort((a, b) => a.display_order - b.display_order);
+
+}
+
+
+/* Technical skills */
+
+export async function getSkills() {
+
+    return getPublishedContent("skills.json");
+
+}
+
+
+/* Featured homepage skills */
+
+export async function getFeaturedSkills() {
+
+    const groups = await getSkills();
+
+    const skills = groups.flatMap(
+        group => group.featured_skills || []
+    );
+
+    return [...new Set(skills)];
+
+}
+
+
+/* Education */
+
+export async function getEducation() {
+
+    return getPublishedContent("education.json");
+
+}
+
+
+/* Certifications */
+
+export async function getCertifications() {
+
+    return getPublishedContent("certifications.json");
+
+}
+
+/* ==================== PLAYGROUND ==================== */
+
+export async function getPlayground() {
+
+    return getPublishedContent("playground.json");
+
+}

@@ -1,212 +1,445 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Games</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://kit.fontawesome.com/969b364b0b.js" crossorigin="anonymous"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arcade | Gabriella Torres-Santiago</title>
+
+    <meta name="description"
+        content="Interactive JavaScript games and creative coding experiments.">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/games.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
 </head>
-<body style="background-color: black;">
 
-<nav style="background-color: black">
-    <a href="index.html">
-<img src="images/logo.png" class="logo" alt="Logo"></a>  
-<ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="games.html">Games</a></li>
-  </ul>
-</nav>
+<body>
 
-<!--click the button-->
-  <div class="game-section">
-    <h2>Catch the Button!</h2>
-    <div class="instructions-click"><br>
-        <p>This is a very simple clicking game made with just html/css/javascript. Each time the page reloads, it will restart the game. 
-            <span id=warning><strong>WARNING:</strong></span> this game ends with slow flashing lights. If you are sensitive to this, please do not click to 60.</p><br>
-    </div>
-    <div class="game-container">
-        <button id="click-me">Click me!</button>
-    </div>
-    <p id="score">Score: 0</p>
-  </div>
-
-<hr class="solid">
-
-<!--memory match-->
-<div class="game-section">
-    <h2>Memory Match Game</h2>
-    <div class="memory-game">
-        <!-- Cards will go here -->
-    </div>
-    <p id="match-status">Score: 0</p>
-        <button id="reset-memory-game">Reset Game</button>
-</div>
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
 
 
-<script src="functions.js"></script>
-<script>
-  const button = document.getElementById("click-me");
-  const container = document.querySelector(".game-container");
-  const scoreDisplay = document.getElementById("score");
-  let score = 0;
-  let bouncing = false;
-  let bounceInterval;
+    <!-- ==================== NAVIGATION ==================== -->
 
-  button.addEventListener("click", () => {
-    score++;
-    scoreDisplay.textContent = "Score: " + score;
+    <header class="header">
 
-    // Update button text at milestones
-    if (score >= 10 && score < 20) {
-      button.textContent = "Keep going!";
-    } else if (score >= 20 && score < 30) {
-      button.textContent = "So close!";
-    } else if (score >= 30 && score < 40) {
-      button.textContent = "Still going?";
-    } else if (score >= 40 && score < 50) {
-      button.textContent = "Ok keep clicking for a surprise!";
-    } else if (score >= 50 && score < 60) {
-      button.textContent = "Here it comes!";
-    } else if (score >= 60 && !bouncing) {
-      button.textContent = "🎉 Party time! 🎉";
-      startRainbowParty();
-    }
+        <nav class="navbar container" aria-label="Main navigation">
 
-    if (!bouncing) {
-      moveButtonRandomly();
-    }
-  });
+            <a href="index.html" class="logo" aria-label="Homepage">
+                GT<span>.</span>
+            </a>
 
-  function moveButtonRandomly() {
-    const btnSize = button.offsetWidth;
-    const maxX = container.clientWidth - btnSize;
-    const maxY = container.clientHeight - button.offsetHeight;
+            <ul class="nav-links">
 
-    const randX = Math.random() * maxX;
-    const randY = Math.random() * maxY;
+                <li><a href="projects.html">Work</a></li>
 
-    button.style.left = `${randX}px`;
-    button.style.top = `${randY}px`;
-  }
+                <li><a href="experience.html">Experience</a></li>
 
-  function startRainbowParty() {
-    bouncing = true;
+                <li><a href="about.html">About</a></li>
 
-    // Add rainbow class to button and container
-    button.classList.add("rainbow");
-    container.classList.add("rainbow");
+                <li>
+                    <a href="playground.html" class="active">
+                        Playground
+                    </a>
+                </li>
 
-    // Start bouncing
-    bounceInterval = setInterval(moveButtonRandomly, 400);
-  }
+                <li><a href="contact.html">Contact</a></li>
 
-    const containerRect = container.getBoundingClientRect();
-    const btnSize = 60;
+            </ul>
 
-    const maxX = container.clientWidth - btnSize;
-    const maxY = container.clientHeight - btnSize;
+            <a href="assets/documents/gtorres_resume_26.pdf"
+                class="btn btn-secondary nav-resume"
+                target="_blank"
+                rel="noopener">
 
-    const randX = Math.random() * maxX;
-    const randY = Math.random() * maxY;
+                Résumé ↗
 
-    button.style.left = `${randX}px`;
-    button.style.top = `${randY}px`;
+            </a>
 
-//memory game
-function setupMemoryGame() {
-    const gameBoard = document.querySelector(".memory-game");
-    const status = document.getElementById("match-status");
-    const images = [
-        "image-1.jpg", "image-1.jpg",
-        "image-2.jpg", "image-2.jpg",
-        "image-3.jpg", "image-3.jpg",
-        "image-4.jpg", "image-4.jpg",
-        "image-5.jpg", "image-5.jpg",
-        "image-6.jpg", "image-6.jpg",
-        "image-7.jpg", "image-7.jpg",
-        "image-8.jpg", "image-8.jpg",
-    ];
+        </nav>
 
-    const shuffled = [...images].sort(() => 0.5 - Math.random());
-    gameBoard.innerHTML = ""; // Clear previous game
-    status.textContent = "Score: 0";
-
-    let flippedCards = [];
-    let matchedPairs = 0;
-
-    function createCard(imageSRC, index) {
-        const card = document.createElement("div");
-        card.classList.add("memory-card");
-        card.dataset.image = imageSRC;
-        card.dataset.index = index;
-
-        const img = document.createElement("img");
-        img.src = `assets/${imageSRC}`; 
-        img.alt = "";
-        img.style.display = "none";
-        img.classList.add("card-image");
-
-        card.appendChild(img);
-        return card;
-    }
-
-    // Create cards
-    shuffled.forEach((imgName, i) => {
-        const card = createCard(imgName, i);
-        gameBoard.appendChild(card);
-    });
-
-    gameBoard.addEventListener("click", (e) => {
-        const card = e.target.closest(".memory-card");
-        if (
-            !card ||
-            card.classList.contains("flipped") ||
-            card.classList.contains("matched") ||
-            flippedCards.length >= 2
-        ) return;
-
-        const img = card.querySelector("img");
-        img.style.display = "block";
-        card.classList.add("flipped");
-        flippedCards.push(card);
-
-        if (flippedCards.length === 2) {
-            const [first, second] = flippedCards;
-            if (first.dataset.image === second.dataset.image) {
-                first.classList.add("matched");
-                second.classList.add("matched");
-                matchedPairs++;
-                status.textContent = `Score: ${matchedPairs}`;
-                if (matchedPairs === images.length / 2) {
-                    status.textContent = "You matched everything!";
-                }
-                flippedCards = [];
-            } else {
-                setTimeout(() => {
-                    first.querySelector("img").style.display = "none";
-                    second.querySelector("img").style.display = "none";
-                    first.classList.remove("flipped");
-                    second.classList.remove("flipped"); 
-                    flippedCards = [];
-                }, 1000);
-            }
-        }
-    });
-}
-
-// Hook up reset button
-document.getElementById("reset-memory-game").addEventListener("click", setupMemoryGame);
-
-// Run once on load
-setupMemoryGame();
+    </header>
 
 
-</script>
+    <!-- ==================== MAIN CONTENT ==================== -->
+
+    <main id="main-content">
+
+
+        <!-- ==================== INTRODUCTION ==================== -->
+
+        <section class="arcade-intro container">
+
+            <a href="playground.html" class="text-link arcade-back">
+
+                ← Back to Playground
+
+            </a>
+
+            <span class="section-label">
+
+                Creative Lab / Interactive Games
+
+            </span>
+
+            <h1>The arcade<span class="accent-text">.</span></h1>
+
+            <p>
+                A collection of interactive experiments built
+                with HTML, CSS, and JavaScript. Take a break,
+                play a game, and explore the fun side of development.
+            </p>
+
+            <div class="arcade-navigation">
+
+                <a href="#click-challenge" class="btn btn-secondary">
+                    Catch the Button ↓
+                </a>
+
+                <a href="#memory-match" class="btn btn-secondary">
+                    Memory Match ↓
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== CLICK CHALLENGE ==================== -->
+
+        <section class="section container game-section"
+            id="click-challenge">
+
+            <div class="game-panel">
+
+                <span class="section-label">
+
+                    001 / JavaScript Game
+
+                </span>
+
+                <h2>Catch the Button!</h2>
+
+                <p class="game-description">
+
+                    Catch the moving button and see how many
+                    times you can click it. Reach 60 clicks
+                    to unlock a colorful surprise.
+
+                </p>
+
+                <div class="skills-list">
+
+                    <span class="skill-tag">JavaScript</span>
+
+                    <span class="skill-tag">Event Handling</span>
+
+                    <span class="skill-tag">DOM Manipulation</span>
+
+                    <span class="skill-tag">CSS Animation</span>
+
+                </div>
+
+
+                <!-- Scoreboard -->
+
+                <div class="game-stats">
+
+                    <div class="game-stat">
+
+                        <span class="stat-label">Current Score</span>
+
+                        <span class="stat-value" id="score">0</span>
+
+                    </div>
+
+                    <div class="game-stat">
+
+                        <span class="stat-label">Target</span>
+
+                        <span class="stat-value">60</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Progress -->
+
+                <progress id="click-progress"
+                    class="game-progress"
+                    value="0"
+                    max="60"
+                    aria-label="Click challenge progress">
+                </progress>
+
+
+                <!-- Playing area -->
+
+                <div class="game-container">
+
+                    <button type="button" id="click-me">
+
+                        Click me!
+
+                    </button>
+
+                </div>
+
+
+                <!-- Game controls -->
+
+                <div class="game-controls">
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        id="reset-click-game">
+
+                        ↻ Restart game
+
+                    </button>
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        id="stop-party"
+                        hidden>
+
+                        Stop celebration
+
+                    </button>
+
+                    <p id="click-status" aria-live="polite">
+
+                        0 / 60 clicks
+
+                    </p>
+
+                </div>
+
+
+                <!-- Optional motion effect -->
+
+                <label class="motion-option">
+
+                    <input type="checkbox" id="party-motion">
+
+                    Enable moving button during celebration
+
+                </label>
+
+                <p class="game-note">
+
+                    The celebration uses rainbow colors.
+                    Extra movement is optional and respects
+                    your device's reduced-motion preference.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== MEMORY MATCH ==================== -->
+
+        <section class="section container game-section"
+            id="memory-match">
+
+            <div class="game-panel">
+
+                <span class="section-label">
+
+                    002 / JavaScript Game
+
+                </span>
+
+                <h2>Memory Match.</h2>
+
+                <p class="game-description">
+
+                    Flip two cards at a time and try to discover
+                    all eight matching pairs. Challenge yourself
+                    to complete the game in as few moves as possible.
+
+                </p>
+
+                <div class="skills-list">
+
+                    <span class="skill-tag">JavaScript</span>
+
+                    <span class="skill-tag">Game Logic</span>
+
+                    <span class="skill-tag">DOM Manipulation</span>
+
+                    <span class="skill-tag">State Management</span>
+
+                </div>
+
+
+                <!-- Scoreboard -->
+
+                <div class="game-stats">
+
+                    <div class="game-stat">
+
+                        <span class="stat-label">Moves</span>
+
+                        <span class="stat-value"
+                            id="memory-moves">0</span>
+
+                    </div>
+
+                    <div class="game-stat">
+
+                        <span class="stat-label">Matched Pairs</span>
+
+                        <span class="stat-value"
+                            id="memory-score">0 / 8</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Memory cards generated by games.js -->
+
+                <div class="memory-game"
+                    aria-label="Memory match game board">
+                </div>
+
+
+                <!-- Game controls -->
+
+                <div class="game-controls">
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        id="reset-memory-game">
+
+                        ↻ Restart game
+
+                    </button>
+
+                    <p id="match-status" aria-live="polite">
+
+                        Find the matching pairs.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== RETURN TO PLAYGROUND ==================== -->
+
+        <section class="section container arcade-contact">
+
+            <span class="section-label">
+
+                Keep exploring
+
+            </span>
+
+            <h2>There's always something new to build.</h2>
+
+            <p>
+                Explore more of my creative coding experiments
+                and personal development projects.
+            </p>
+
+            <a href="playground.html" class="btn btn-primary">
+
+                Back to Playground ↗
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content container">
+
+            <div>
+
+                <a href="index.html" class="logo"
+                    aria-label="Homepage">
+
+                    GT<span>.</span>
+
+                </a>
+
+                <p>
+                    Designed and developed by
+                    Gabriella Torres-Santiago.
+                </p>
+
+                <p>
+                    &copy; <span id="current-year">2026</span>
+                    Gabriella Torres-Santiago
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="https://github.com/gntorress"
+                    target="_blank" rel="noopener">
+
+                    GitHub ↗
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/gntorress/"
+                    target="_blank" rel="noopener">
+
+                    LinkedIn ↗
+
+                </a>
+
+                <a href="contact.html">Contact ↗</a>
+
+                <a href="#main-content">Back to top ↑</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script type="module" src="assets/js/main.js"></script>
+
+    <script src="assets/js/games.js" defer></script>
 
 </body>
+
 </html>

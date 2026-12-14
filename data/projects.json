@@ -135,5 +135,60 @@
         "featured": true,
         "published": true,
         "display_order": 3
-    }
+    },
+    {
+    "id": "book-tracker",
+    "slug": "book-tracker",
+    "title": "Shelf — Personal Book Tracker",
+    "category": "Personal",
+    "organization": "Independent Project",
+    "role": "Frontend Developer",
+    "status": "Live",
+
+    "summary": "A responsive React application for discovering books, organizing personal reading collections, tracking reading progress, and maintaining personalized ratings and notes.",
+
+    "overview": "Shelf is a personal reading management application that combines book discovery with a customizable digital bookshelf. Users can search for books, build their own collection, and manage their reading activity through an interactive interface.",
+
+    "challenge": "The project explores how to build a personalized reading management experience with external API integration and persistent client-side storage, without requiring a backend or user authentication.",
+
+    "responsibilities": "Designed and developed the application interface, React components, application state, API integration, browser storage, and responsive styling.",
+
+    "implementation": "Built with React and Vite using a component-based architecture. React hooks manage application state and synchronize reading collections with browser localStorage. The Open Library API supplies book search results through debounced requests. Reusable components handle search, book cards, editing dialogs, and manual book entry. CSS variables support customizable light and dark themes.",
+
+    "features": [
+        "Book discovery through the Open Library API",
+        "Debounced autocomplete search",
+        "Personal digital bookshelf",
+        "Manual book entry with custom book information",
+        "Reading status filters and collection counts",
+        "Star ratings and personalized reading notes",
+        "Book editing and deletion with confirmation",
+        "Persistent browser storage",
+        "Light and dark themes",
+        "Responsive card-based interface"
+    ],
+
+    "outcome": "Developed and published a functional client-side reading management application that demonstrates independent frontend development, API integration, reusable React components, and persistent application state. The current version stores collections locally in the user's browser, with cross-device synchronization as a potential future enhancement.",
+
+    "technologies": [
+        "React",
+        "JavaScript",
+        "JSX",
+        "Vite",
+        "CSS",
+        "REST APIs",
+        "Open Library API",
+        "LocalStorage",
+        "Cloudflare"
+    ],
+
+    "cover_image": null,
+    "gallery": [],
+    "github_url": "https://github.com/gntorress/book-tracker-search",
+    "demo_url": "https://book-tracker-search.gntorress.workers.dev/",
+
+    "featured": true,
+    "published": true,
+    "display_order": 4
+}
 ]

@@ -1,0 +1,45 @@
+
+[
+    {
+        "id": "memory-match",
+        "slug": "memory-match",
+        "title": "Memory Match",
+        "category": "Game",
+        "description": "An interactive memory game featuring 16 image cards, eight matching pairs, randomized card placement, and move tracking.",
+        "technologies": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "DOM Manipulation",
+            "State Management"
+        ],
+        "symbol": "♠",
+        "cover_image": null,
+        "play_url": "games.html#memory-match",
+        "github_url": null,
+        "status": "Playable",
+        "published": true,
+        "display_order": 1
+    },
+    {
+        "id": "click-challenge",
+        "slug": "click-challenge",
+        "title": "Catch the Button!",
+        "category": "Game",
+        "description": "A moving button challenge featuring dynamic positioning, score milestones, progress tracking, and a rainbow celebration at 60 clicks.",
+        "technologies": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Event Handling",
+            "DOM Manipulation"
+        ],
+        "symbol": "◎",
+        "cover_image": null,
+        "play_url": "games.html#click-challenge",
+        "github_url": null,
+        "status": "Playable",
+        "published": true,
+        "display_order": 2
+    }
+]

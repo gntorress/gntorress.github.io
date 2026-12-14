@@ -1,0 +1,114 @@
+
+[
+    {
+        "id": "power-platform",
+        "title": "Power Platform",
+        "description": "Enterprise application development and business process automation.",
+        "skills": [
+            "Power Apps (Canvas)",
+            "Power Apps (Model-Driven)",
+            "Power Automate",
+            "Power Fx",
+            "Power Pages",
+            "Dynamics 365"
+        ],
+        "featured_skills": [
+            "Power Apps",
+            "Power Automate",
+            "Power Fx",
+            "Dynamics 365"
+        ],
+        "published": true,
+        "display_order": 1
+    },
+    {
+        "id": "dataverse-data",
+        "title": "Dataverse & Data",
+        "description": "Structured data architecture and scalable application queries.",
+        "skills": [
+            "Microsoft Dataverse",
+            "Table and Relationship Modeling",
+            "Choice Columns",
+            "Business Rules",
+            "Delegation-Aware Queries",
+            "Dataflows"
+        ],
+        "featured_skills": [
+            "Dataverse"
+        ],
+        "published": true,
+        "display_order": 2
+    },
+    {
+        "id": "alm-administration",
+        "title": "ALM & Administration",
+        "description": "Application lifecycle management, security, and maintainable deployments.",
+        "skills": [
+            "Managed and Unmanaged Solutions",
+            "Environment Variables",
+            "Connection References",
+            "Security Roles",
+            "Power Platform Admin Center",
+            "DLP Policies"
+        ],
+        "featured_skills": [
+            "ALM"
+        ],
+        "published": true,
+        "display_order": 3
+    },
+    {
+        "id": "integration-pro-code",
+        "title": "Integration & Pro-Code",
+        "description": "Extending platform capabilities through custom development and integrations.",
+        "skills": [
+            "TypeScript",
+            "JavaScript",
+            "SharePoint Framework (SPFx)",
+            "Dataverse Web API",
+            "REST Integrations"
+        ],
+        "featured_skills": [
+            "TypeScript",
+            "JavaScript",
+            "SPFx",
+            "REST APIs"
+        ],
+        "published": true,
+        "display_order": 4
+    },
+    {
+        "id": "development-tools",
+        "title": "Development Tools",
+        "description": "Programming languages, development environments, and collaboration tools.",
+        "skills": [
+            "SharePoint Online",
+            "Microsoft 365",
+            "Git",
+            "VS Code",
+            "Java",
+            "Python",
+            "HTML",
+            "CSS"
+        ],
+        "featured_skills": [],
+        "published": true,
+        "display_order": 5
+    },
+    {
+        "id": "technical-practices",
+        "title": "Technical Practices",
+        "description": "Collaborative development and long-term solution maintainability.",
+        "skills": [
+            "Technical Documentation",
+            "Project Handoff",
+            "Software Testing",
+            "Developer Mentoring",
+            "Code and Build Reviews",
+            "Development Standards"
+        ],
+        "featured_skills": [],
+        "published": true,
+        "display_order": 6
+    }
+]
