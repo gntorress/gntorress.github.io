@@ -1,0 +1,350 @@
+
+/* ==========================================================
+   PLAYGROUND INTRODUCTION
+========================================================== */
+
+.lab-intro {
+    padding-block: 96px;
+}
+
+.lab-intro-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.lab-intro h1 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    margin-bottom: 24px;
+}
+
+.lab-intro p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 16px;
+    max-width: 650px;
+}
+
+.lab-intro .btn {
+    margin-top: 16px;
+}
+
+
+/* ==========================================================
+   DECORATIVE CODE WINDOW
+========================================================== */
+
+.code-window {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.code-window-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 16px 20px;
+
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--text-secondary);
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.window-dots span:nth-child(1) {
+    background: #985E60;
+}
+
+.window-dots span:nth-child(2) {
+    background: #AD9862;
+}
+
+.window-dots span:nth-child(3) {
+    background: var(--accent);
+}
+
+.code-window-body {
+    padding: 32px;
+    font-family: var(--font-mono);
+    font-size: clamp(0.8rem, 2vw, 1rem);
+    line-height: 2;
+}
+
+.code-comment {
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.code-keyword {
+    color: #C4A6CE;
+}
+
+.code-function {
+    color: var(--accent-light);
+}
+
+.code-indent {
+    padding-left: 24px;
+}
+
+.code-cursor {
+    width: 8px;
+    height: 18px;
+    margin-top: 12px;
+    background: var(--accent-light);
+    animation: lab-cursor 1s step-end 4;
+    animation-fill-mode: forwards;
+}
+
+@keyframes lab-cursor {
+    50%, 100% {
+        opacity: 0;
+    }
+}
+
+
+/* ==========================================================
+   EXPERIMENT GRID
+========================================================== */
+
+.experiment-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 300px), 1fr)
+    );
+    gap: 24px;
+}
+
+
+/* ==========================================================
+   EXPERIMENT CARDS
+========================================================== */
+
+.experiment-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 24px;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    transition: var(--transition);
+}
+
+.experiment-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-light);
+}
+
+.experiment-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    aspect-ratio: 16 / 9;
+
+    margin-bottom: 24px;
+
+    background: radial-gradient(
+        circle at center,
+        #263B2A,
+        var(--bg-primary)
+    );
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+
+    overflow: hidden;
+}
+
+.experiment-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.experiment-symbol {
+    font-size: 4rem;
+    color: var(--accent-light);
+    transition: transform var(--transition);
+}
+
+.experiment-card:hover .experiment-symbol {
+    transform: scale(1.12);
+}
+
+.experiment-card .section-label {
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+}
+
+.experiment-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.experiment-card p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.experiment-card .skills-list {
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+.experiment-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+
+/* ==========================================================
+   EXPERIMENT STATUS
+========================================================== */
+
+.lab-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--accent-light);
+}
+
+.lab-status-dot {
+    width: 7px;
+    height: 7px;
+    background: var(--accent-light);
+    border-radius: 50%;
+}
+
+
+/* ==========================================================
+   FUTURE EXPERIMENTS
+========================================================== */
+
+.lab-future-card {
+    margin-top: 32px;
+    padding: 36px;
+
+    background: var(--bg-secondary);
+    border: 1px dashed var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.lab-future-card h3 {
+    font-size: 1.5rem;
+    margin-block: 20px 16px;
+}
+
+.lab-future-card p {
+    max-width: 650px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.lab-future-card .skills-list {
+    margin-bottom: 0;
+}
+
+
+/* ==========================================================
+   PROFESSIONAL WORK CALLOUT
+========================================================== */
+
+.lab-contact {
+    text-align: center;
+}
+
+.lab-contact p {
+    max-width: 650px;
+    margin: 20px auto 32px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .lab-intro-layout {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .code-window {
+        max-width: 550px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .lab-intro {
+        padding-block: 56px;
+    }
+
+    .lab-intro h1 {
+        font-size: clamp(2.4rem, 9vw, 3.2rem);
+    }
+
+    .experiment-card,
+    .lab-future-card,
+    .code-window-body {
+        padding: 20px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .code-cursor {
+        animation: none;
+    }
+
+    .experiment-card,
+    .experiment-symbol {
+        transition: none;
+    }
+
+    .experiment-card:hover,
+    .experiment-card:hover .experiment-symbol {
+        transform: none;
+    }
+
+}

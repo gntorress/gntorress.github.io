@@ -1,205 +1,314 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="https://kit.fontawesome.com/969b364b0b.js" crossorigin="anonymous"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Work &amp; Projects | Gabriella Torres-Santiago</title>
+
+    <meta name="description"
+        content="Explore my enterprise applications, Power Platform solutions, automation workflows, and personal software development projects.">
+
+    <!-- ==================== GOOGLE FONTS ==================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- ==================== STYLESHEETS ==================== -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/work.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+
 </head>
-<body style="background-color: black;">
 
-<nav style="background-color: black">
-    <a href="index.html">
-<img src="images/logo.png" class="logo" alt="Logo"></a>  
-<ul>
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="contact.html">Contact</a></li>
-    <li><a href="games.html">Games</a></li>
-  </ul>
-</nav>
+<body>
 
-<div id="projects">
-  <div class="container">
-    <h1 class="sub-title" style="text-align: center;">Projects</h1>
-    <div class="projects-layout">
-      <!-- Sidebar Menu -->
-      <div class="project-menu">
-        <ul>
-          <li><button class="project-filter active" data-filter="all">All Projects</button></li>
-          <li><button class="project-filter" data-filter="school">School Projects</button></li>
-          <li><button class="project-filter" data-filter="personal">Personal Projects</button></li>
-          <li><button class="project-filter" data-filter="work">Work Projects</button></li>
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
+
+
+    <!-- ==================== NAVIGATION ==================== -->
+
+    <!-- ==================== SHARED HEADER ==================== -->
+
+<header class="header" id="site-header">
+
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a href="index.html" class="logo">
+            GT<span>.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="projects.html">Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
 
-      <!-- Project Cards -->
-      <div class="project-content">
-        <div class="project-box school">
-          <h3>AI Emotion Detection</h3>
-          <p class="project-description">
-            For my senior seminar project, I created an AI with Emotion Detection through face and voice. It would watch a video in a folder, and give 25 guesses on what the emotion is.
-            With face alone, my project was 90%-100% accurate, while adding voice made it ~70%-80% accurate. The AI can only detect the emotion if it is exaggerated.
-            If you would like to see my (very messy) code, or read my research paper, see the links below.
-          </p>
-          <div class="project-icons" style="text-align: center;">
-            <a href="https://github.com/gntorress/senior-sem" target="_blank"><i class="fa-brands fa-github"></i></a>
-            <a href="SeniorSem Paper.pdf" target="_blank"><i class="fa-solid fa-download"></i></a>
-          </div>
-        </div>
+    </nav>
 
-        <div class="project-box personal">
-          <h3>Portfolio Website</h3>
-          <p class="project-description">The website you are on right now is one of many attempts at a porfolio website. While the functions/layouts are 
-            generally the same, I cannot decide what kind of style to do. If you would like to view the code for it, click below!
-          </p>
-          <div class="project-icons" style="text-align: center;">
-            <a href="https://github.com/gntorress/gntorress.github.io" target="_blank"><i class="fa-brands fa-github"></i></a>
-          </div>
-        </div>
+</header>
 
-        <div class="project-box work">
-          <h3>Adaptive Card</h3>
-          <p class="project-description">During my time as a student developer, I created an adaptive card using Typescript and SPFX for the helpdesk. It was a user-facing ticketing system, 
-            where a user could submit a request to open a ticket. It got sent to the helpdesk in Teams, which they then could assign to a technician and categorize it. While I cannot show 
-            the full code, view a template below!
-          </p>
-          <div class="project-icons" style="text-align: center;">
-            <a href="https://github.com/gntorress/adaptivecard_ticket" target="_blank"><i class="fa-brands fa-github"></i></a>
-          </div>
-        </div>
 
-        <div class="project-box work">
-          <h3>Forms Repository</h3>
-          <p class="project-description">The development team I worked with created a "Forms Repository" webpart. This repo held all of the universities forms, categorized by department. 
-            I updated the property pane for easy configuration when using as a webpart, as well as updated the styling to look more clean. The repo is used by all students, staff, and faculty each day!
-          </p>
-        </div>
+    <!-- ==================== MAIN CONTENT ==================== -->
 
-        <div class="project-box school">
-          <h3>Facial Detection Robot</h3>
-          <p class="project-description">For my Computer Architecture class, me and three other classmates created a facial recognition bot, with the physical components coming from a kit.
-            The bot would look at a person, lock in on them, then give a prediction on who they thing it is. I was the main coder for the facial recognition, and I modeled the code using 
-            the below repo on GitHub.
-          </p>
-          <div class="project-icons" style="text-align: center;">
-            <a href="https://github.com/Ymanawat/FaceRecognizer" target="_blank"><i class="fa-brands fa-github"></i></a>
-          </div>
-        </div>
+    <main id="main-content">
 
-        <div class="project-box school">
-          <h3>Pet Matching Website</h3>
-          <p class="project-description">For my Software Engineering class, in a 6 person group project, we created a pet matching website to match users to a pet that would fit them the most, using 
-            the roster from the Spartanburg Humane Society. While one of our groups members was the main creator of the backend, using SQL to create a database, the rest of us were in charge of the 
-            frontend. In this class, learned SCRUM and Sprint methods, dividing up the work and creating times for us to check in with each other on our pieces.
-          <div class="project-icons" style="text-align: center;">
-          </div>
-        </div>
+        <!-- ==================== PAGE INTRODUCTION ==================== -->
 
-        <div class="project-box work">
-          <h3>Customer Service Hub
-          </h3>
-          <p class="project-description">At my SharePoint development role, I helped design and implement a custom IT Help Desk ticketing system using Dynamics 365 and Power Pages. The system enables 
-            technicians to efficiently create, view, assign, and resolve tickets while maintaining direct communication with end users. On the user side, members of the university can easily submit new requests, 
-            track the status of their tickets, and access a knowledge base for self-service support. We also built back-end automations that trigger on specific events, streamlining ticket updates and 
-            ensuring information flows seamlessly between users and technicians.
-          <div class="project-icons" style="text-align: center;">
-          </div>
-        </div>
+        <section class="work-intro container">
 
-        </div>
-      </div>
+            <span class="section-label">
+                Portfolio / Selected Work
+            </span>
+
+            <h1 id="work-title">
+
+                Work &amp; projects<span class="accent-text">.</span>
+
+            </h1>
+
+            <p id="work-description">
+
+                A collection of enterprise applications,
+                automation solutions, and personal development
+                projects. Built with purpose, designed for
+                real-world use.
+
+            </p>
+
+            <div class="work-intro-tags">
+
+                <span>Enterprise Applications</span>
+
+                <span>Business Process Automation</span>
+
+                <span>Custom Development</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== PROJECT LIBRARY ==================== -->
+
+        <section class="project-library container"
+            aria-label="Project library">
+
+
+            <!-- ==================== SEARCH AND FILTERS ==================== -->
+
+            <div class="project-controls">
+
+                <div class="search-row">
+
+
+                    <!-- Search -->
+
+                    <div class="search-field">
+
+                        <label for="project-search" class="filter-label">
+                            Search projects
+                        </label>
+
+                        <input type="search"
+                            id="project-search"
+                            placeholder="Search by name, technology..."
+                            autocomplete="off">
+
+                    </div>
+
+
+                    <!-- Technology filter -->
+
+                    <div class="technology-field">
+
+                        <label for="technology-filter"
+                            class="filter-label">
+
+                            Technology
+
+                        </label>
+
+                        <select id="technology-filter">
+
+                            <option value="all">
+                                All technologies
+                            </option>
+
+                            <!-- Generated dynamically -->
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Category filters -->
+
+                <div class="category-row">
+
+                    <div class="category-filters"
+                        aria-label="Filter by project category">
+
+                        <button type="button"
+                            class="filter-btn active"
+                            data-category="all"
+                            aria-pressed="true">
+
+                            All projects
+
+                        </button>
+
+                        <button type="button"
+                            class="filter-btn"
+                            data-category="professional"
+                            aria-pressed="false">
+
+                            Professional
+
+                        </button>
+
+                        <button type="button"
+                            class="filter-btn"
+                            data-category="personal"
+                            aria-pressed="false">
+
+                            Personal
+
+                        </button>
+
+                        <button type="button"
+                            class="filter-btn"
+                            data-category="academic"
+                            aria-pressed="false">
+
+                            Academic
+
+                        </button>
+
+                    </div>
+
+                    <button type="button"
+                        class="reset-btn"
+                        id="reset-filters">
+
+                        Clear filters
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ==================== PROJECT RESULTS ==================== -->
+
+            <div class="results-heading">
+
+                <p id="project-count" aria-live="polite">
+
+                    Loading projects...
+
+                </p>
+
+            </div>
+
+
+            <!--
+                Projects generated dynamically from projects.json.
+
+                Future CMS:
+                Projects will be managed through /admin/
+                and retrieved from Supabase.
+            -->
+
+            <div class="project-grid"
+                id="all-projects"
+                aria-busy="true">
+
+                <div class="empty-state">
+
+                    <p>Loading projects...</p>
+
+                </div>
+
+            </div>
+
+            <noscript>
+                <p>JavaScript is required to display this project library.</p>
+            </noscript>
+
+        </section>
+
+
+        <!-- ==================== CONTACT CALLOUT ==================== -->
+
+        <section class="section container">
+
+            <div class="work-contact">
+
+                <span class="section-label">
+                    Interested in my work?
+                </span>
+
+                <h2>Let's build something together.</h2>
+
+                <p>
+                    I'm open to opportunities in application
+                    development, Power Platform, automation,
+                    and software development.
+                </p>
+
+                <a href="contact.html" class="btn btn-primary">
+
+                    Get in touch ↗
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+<!-- ==================== SHARED FOOTER ==================== -->
+
+<footer class="footer" id="site-footer">
+
+    <div class="footer-content container">
+
+        <p>Gabriella Torres-Santiago</p>
+
+        <a href="contact.html">Contact</a>
+
     </div>
-  </div>
-</div>
 
-<!-- Popup -->
-<div id="modal" class="modal">
-  <div class="modal-box">
-    <span class="close" onclick="closeModal()">&times;</span>
-    <div id="modal-content"></div> 
-  </div>
-</div>
+</footer>
 
 
-<!-- JavaScript -->
-<script>
-//project menu filter
-const buttons = document.querySelectorAll('.project-filter');
-const boxes = document.querySelectorAll('.project-box');
+    <!-- ==================== JAVASCRIPT ==================== -->
 
-buttons.forEach(button => {
-  button.addEventListener('click', () => {
-    document.querySelector('.project-filter.active').classList.remove('active');
-    button.classList.add('active');
-    const filter = button.getAttribute('data-filter');
+    <script type="module" src="assets/js/main.js"></script>
 
-    boxes.forEach(box => {
-      if (filter === 'all' || box.classList.contains(filter)) {
-        box.style.display = 'block';
-      } else {
-        box.style.display = 'none';
-      }
-    });
-  });
-});
+    <script type="module" src="assets/js/work.js"></script>
 
-//functionality for preview/wordcount/read more
-const MAX_LENGTH = 150;
+    <script type="module" src="assets/js/layout.js"></script>
 
-document.querySelectorAll('.project-description').forEach(desc => {
-  const fullText = desc.textContent.trim();
-  desc.setAttribute('data-full', fullText); // Store full text
-
-  if (fullText.length > MAX_LENGTH) {
-    const previewText = fullText.slice(0, MAX_LENGTH) + '...';
-
-    const readMoreBtn = document.createElement('button');
-    readMoreBtn.textContent = "Read More";
-    readMoreBtn.classList.add('read-more-btn');
-
-    readMoreBtn.addEventListener('click', () => {
-      const projectBox = desc.closest('.project-box');
-      showModalFromProject(projectBox);
-    });
-
-    desc.textContent = previewText + " ";
-    desc.appendChild(readMoreBtn);
-  }
-});
-
-
-//popup
-function showModalFromProject(projectBox) {
-  const modal = document.getElementById('modal');
-  const modalContent = document.getElementById('modal-content');
-
-  const title = projectBox.querySelector('h3')?.textContent || '';
-  const descriptionElem = projectBox.querySelector('.project-description');
-  const fullText = descriptionElem?.getAttribute('data-full') || '';
-  const icons = projectBox.querySelector('.project-icons')?.cloneNode(true);
-
-  modalContent.innerHTML = `
-    <h2>${title}</h2>
-    <p>${fullText}</p>
-  `;
-
-  if (icons) modalContent.appendChild(icons);
-
-  modal.style.display = 'block';
-}
-
-
-
-  function closeModal() {
-    document.getElementById('modal').style.display = 'none';
-  }
-</script>
-
-<script src="functions.js"></script>
 </body>
+
 </html>

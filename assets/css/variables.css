@@ -1,0 +1,41 @@
+:root {
+    /* Backgrounds */
+    --bg-primary: #101310;
+    --bg-secondary: #161A17;
+    --bg-card: #1B201C;
+
+    /* Brand colors */
+    --accent: #3C7E41;
+    --accent-light: #A3C4A0;
+    --accent-dark: #28582C;
+
+    /* Text */
+    --text-primary: #EBEEE9;
+    --text-secondary: #9CA69D;
+
+    /* Borders */
+    --border-color: #303B31;
+
+    /* Fonts */
+    --font-heading: "Space Grotesk", sans-serif;
+    --font-body: "Inter", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    /* Layout */
+    --max-width: 1200px;
+    --nav-height: 72px;
+
+    /* Spacing */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 48px;
+    --space-xl: 96px;
+
+    /* Border radius */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+
+    --transition: 0.25s ease;
+}

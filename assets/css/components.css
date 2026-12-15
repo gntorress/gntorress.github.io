@@ -1,0 +1,676 @@
+
+/* ==========================================================
+   NAVIGATION
+========================================================== */
+
+.header {
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar {
+    min-height: var(--nav-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: var(--text-primary);
+}
+
+.logo span {
+    color: var(--accent-light);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    position: relative;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    transition: color var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.nav-links a[aria-current="page"] {
+    color: var(--accent-light);
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 1px;
+    background: var(--accent-light);
+    transition: width var(--transition);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after,
+.nav-links a[aria-current="page"]::after {
+    width: 100%;
+}
+
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 22px;
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+
+/* Primary button */
+
+.btn-primary {
+    background: var(--accent-light);
+    color: var(--bg-primary);
+}
+
+.btn-primary:hover {
+    background: var(--text-primary);
+    transform: translateY(-2px);
+}
+
+
+/* Secondary button */
+
+.btn-secondary {
+    background: transparent;
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn-secondary:hover {
+    border-color: var(--accent-light);
+    color: var(--accent-light);
+    transform: translateY(-2px);
+}
+
+
+/* Navigation résumé button */
+
+.nav-resume {
+    padding: 8px 16px;
+    white-space: nowrap;
+}
+
+
+/* Standard text link */
+
+.text-link {
+    display: inline-block;
+    color: var(--accent-light);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+
+/* ==========================================================
+   GENERAL SECTIONS
+========================================================== */
+
+.section {
+    border-top: 1px solid var(--border-color);
+}
+
+.section-label {
+    display: block;
+
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: var(--accent-light);
+
+    margin-bottom: 16px;
+}
+
+.section h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    letter-spacing: -0.04em;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.section-heading p {
+    color: var(--text-secondary);
+    margin-top: 12px;
+}
+
+.section-heading > .text-link {
+    flex-shrink: 0;
+}
+
+.accent-text {
+    color: var(--accent-light);
+}
+
+
+/* ==========================================================
+   PROFESSIONAL HIGHLIGHTS
+========================================================== */
+
+.professional-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 32px;
+    padding-block: 32px;
+
+    border-top: 1px solid var(--border-color);
+}
+
+.highlight {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.highlight h3 {
+    font-size: 1.15rem;
+    color: var(--text-primary);
+}
+
+.highlight p {
+    max-width: 300px;
+
+    font-size: 0.85rem;
+    line-height: 1.7;
+
+    color: var(--text-secondary);
+}
+
+
+/* ==========================================================
+   PROJECT GRID
+========================================================== */
+
+.project-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 280px), 1fr)
+    );
+
+    gap: 24px;
+}
+
+
+/* ==========================================================
+   PROJECT CARDS
+========================================================== */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    padding: 24px;
+
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    transition: var(--transition);
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-light);
+}
+
+
+/* Project thumbnail */
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+
+    border-radius: var(--radius-sm);
+
+    margin-bottom: 20px;
+}
+
+
+/* Project category */
+
+.project-card .section-label {
+    font-size: 0.65rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+
+/* Project title */
+
+.project-card h3 {
+    font-size: 1.3rem;
+    line-height: 1.4;
+    color: var(--text-primary);
+}
+
+
+/* Project description */
+
+.project-card p {
+    margin-block: 16px;
+
+    font-size: 0.9rem;
+    line-height: 1.8;
+
+    color: var(--text-secondary);
+}
+
+
+/* Project technology tags */
+
+.project-card .skills-list {
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-top: 12px;
+}
+
+
+/* Future case study button */
+
+.project-card .btn {
+    align-self: flex-start;
+    margin-top: 24px;
+}
+
+
+/* ==========================================================
+   LOADING AND EMPTY STATES
+========================================================== */
+
+.empty-state {
+    grid-column: 1 / -1;
+
+    padding: 40px 24px;
+
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+
+    border: 1px dashed var(--border-color);
+    border-radius: var(--radius-md);
+
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.empty-state .text-link {
+    margin-top: 12px;
+}
+
+
+/* ==========================================================
+   TECHNICAL SKILLS AND TAGS
+========================================================== */
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+
+    gap: 8px;
+
+    margin-block: 24px;
+}
+
+.skill-tag {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 7px 12px;
+
+    background: var(--bg-secondary);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+
+    color: var(--accent-light);
+
+    transition: var(--transition);
+}
+
+.skill-tag:hover {
+    border-color: var(--accent-light);
+}
+
+
+/* ==========================================================
+   PROFESSIONAL EXPERIENCE
+========================================================== */
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.experience-card {
+    padding: 28px;
+
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    transition: border-color var(--transition);
+}
+
+.experience-card:hover {
+    border-color: var(--accent);
+}
+
+
+/* Job heading */
+
+.experience-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+.experience-heading h3 {
+    font-size: 1.25rem;
+    margin-bottom: 6px;
+
+    color: var(--text-primary);
+}
+
+
+/* Company */
+
+.company-name {
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    color: var(--accent-light);
+}
+
+
+/* Employment dates */
+
+.experience-date {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+
+    color: var(--text-secondary);
+}
+
+
+/* Job description */
+
+.experience-description {
+    margin-top: 20px;
+
+    font-size: 0.9rem;
+    line-height: 1.8;
+
+    color: var(--text-secondary);
+}
+
+.experience-card .skills-list {
+    margin-bottom: 0;
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.footer {
+    padding-block: 40px;
+
+    background: var(--bg-secondary);
+
+    border-top: 1px solid var(--border-color);
+}
+
+.footer-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 32px;
+}
+
+.footer p {
+    margin-top: 8px;
+
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+
+    gap: 24px;
+
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.footer-links a {
+    transition: color var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--accent-light);
+}
+
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+
+    padding: 12px;
+
+    background: var(--accent-light);
+    color: var(--bg-primary);
+
+    border-radius: var(--radius-sm);
+
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 16px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* ==========================================================
+   COMPONENT RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 16px;
+    }
+
+    .professional-highlights {
+        gap: 24px;
+    }
+
+    .section-heading > .text-link {
+        flex-shrink: 1;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .professional-highlights {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .highlight p {
+        max-width: none;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .project-card {
+        padding: 20px;
+    }
+
+    .experience-card {
+        padding: 20px;
+    }
+
+    .experience-heading {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .experience-heading h3 {
+        font-size: 1.15rem;
+    }
+
+    .experience-description {
+        margin-top: 16px;
+    }
+
+    .skill-tag {
+        padding: 6px 10px;
+        font-size: 0.65rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .footer-links {
+        gap: 16px;
+    }
+
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .btn,
+    .project-card,
+    .experience-card,
+    .skill-tag,
+    .nav-links a,
+    .nav-links a::after,
+    .footer-links a {
+        transition: none;
+    }
+
+    .btn:hover,
+    .project-card:hover {
+        transform: none;
+    }
+
+}
+/* ==================== CLICKABLE PROJECT CARDS ==================== */
+
+a.project-card {
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--text-primary);
+}
+
+.project-card-link {
+    display: block;
+
+    margin-top: 24px;
+    padding-top: 16px;
+
+    border-top: 1px solid var(--border-color);
+
+    font-size: 0.85rem;
+    font-weight: 500;
+
+    color: var(--accent-light);
+
+    transition: color var(--transition);
+}
+
+.project-card:hover .project-card-link {
+    color: var(--text-primary);
+}
+
+.project-card:focus-visible {
+    outline: 2px solid var(--accent-light);
+    outline-offset: 4px;
+}

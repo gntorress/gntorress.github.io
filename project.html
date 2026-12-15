@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project | Gabriella Torres-Santiago</title>
+
+    <meta name="description" content="Project case study and technical implementation.">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/project-detail.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
+
+
+    <!-- ==================== NAVIGATION ==================== -->
+
+    <!-- ==================== SHARED HEADER ==================== -->
+
+<header class="header" id="site-header">
+
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a href="index.html" class="logo">
+            GT<span>.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="projects.html">Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+
+    <main id="main-content" class="container">
+
+        <div class="project-back">
+
+            <a href="projects.html" class="text-link">
+
+                ← Back to all projects
+
+            </a>
+
+        </div>
+
+
+        <!-- Loading and error messages -->
+
+        <div id="project-status" class="empty-state" role="status">
+
+            Loading project...
+
+        </div>
+
+
+        <!-- ==================== PROJECT CONTENT ==================== -->
+
+        <article id="project-content" hidden>
+
+
+            <!-- Project introduction -->
+
+            <header class="project-hero">
+
+                <span class="section-label" id="project-category"></span>
+
+                <h1 id="project-title"></h1>
+
+                <p class="project-summary" id="project-summary"></p>
+
+                <div class="skills-list" id="project-technologies"></div>
+
+                <div class="project-links" id="project-links"></div>
+
+            </header>
+
+
+            <!-- Cover image -->
+
+            <figure class="project-cover" id="project-cover" hidden>
+
+                <img id="project-cover-image" alt="">
+
+            </figure>
+
+
+            <!-- Project metadata -->
+
+            <div class="project-metadata" id="project-metadata" hidden></div>
+
+
+            <!-- Case study -->
+
+            <div class="case-study-layout">
+
+                <!-- Table of contents -->
+
+                <aside class="case-study-sidebar" id="case-study-sidebar" hidden>
+
+                    <nav aria-label="Project sections">
+
+                        <span class="section-label">On this page</span>
+
+                        <ul id="project-contents"></ul>
+
+                    </nav>
+
+                </aside>
+
+
+                <!-- Dynamic sections -->
+
+                <div class="case-study-body" id="case-study-body"></div>
+
+            </div>
+
+
+            <!-- Project navigation -->
+
+            <div class="project-navigation">
+
+                <a href="projects.html" class="text-link">
+
+                    ← All projects
+
+                </a>
+
+                <a id="next-project"
+                    class="text-link"
+                    hidden>
+
+                    Next project →
+
+                </a>
+
+            </div>
+
+        </article>
+
+        <noscript>
+            <p>JavaScript is required to display this case study.</p>
+        </noscript>
+
+    </main>
+
+
+<!-- ==================== SHARED FOOTER ==================== -->
+
+<footer class="footer" id="site-footer">
+
+    <div class="footer-content container">
+
+        <p>Gabriella Torres-Santiago</p>
+
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+</footer>
+
+
+    <!-- JavaScript -->
+
+    <script type="module" src="assets/js/main.js"></script>
+
+    <script type="module" src="assets/js/project-detail.js"></script>
+
+    <script type="module" src="assets/js/layout.js"></script>
+
+</body>
+
+</html>

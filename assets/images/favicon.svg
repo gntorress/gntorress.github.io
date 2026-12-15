@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 64 64">
+
+    <rect
+        width="64"
+        height="64"
+        rx="12"
+        fill="#101310"/>
+
+    <text
+        x="8"
+        y="41"
+        font-family="Arial, sans-serif"
+        font-size="29"
+        font-weight="bold"
+        fill="#EBEEE9">GT</text>
+
+    <circle
+        cx="53"
+        cy="40"
+        r="3.4"
+        fill="#A3C4A0"/>
+
+</svg>

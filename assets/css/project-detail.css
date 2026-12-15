@@ -1,0 +1,346 @@
+
+/* ==========================================================
+   PROJECT BACK LINK
+========================================================== */
+
+.project-back {
+    padding-top: 40px;
+}
+
+#project-status {
+    margin-block: 48px 96px;
+}
+
+
+/* ==========================================================
+   PROJECT HERO
+========================================================== */
+
+.project-hero {
+    padding-block: 48px;
+}
+
+.project-hero h1 {
+    max-width: 1000px;
+
+    font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1.1;
+
+    margin-bottom: 24px;
+}
+
+.project-summary {
+    max-width: 780px;
+
+    font-size: 1.1rem;
+    line-height: 1.8;
+
+    color: var(--text-secondary);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* ==========================================================
+   PROJECT COVER
+========================================================== */
+
+.project-cover {
+    margin-bottom: 40px;
+
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+}
+
+.project-cover img {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+}
+
+
+/* ==========================================================
+   PROJECT METADATA
+========================================================== */
+
+.project-metadata {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 24px;
+    padding-block: 32px;
+    margin-bottom: 32px;
+
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.metadata-label {
+    display: block;
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+
+    margin-bottom: 8px;
+}
+
+.metadata-value {
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    color: var(--text-primary);
+}
+
+
+/* ==========================================================
+   CASE STUDY LAYOUT
+========================================================== */
+
+.case-study-layout {
+    display: grid;
+
+    grid-template-columns: 200px minmax(0, 1fr);
+
+    align-items: start;
+    gap: 64px;
+
+    padding-block: 48px;
+}
+
+.case-study-layout:has(.case-study-sidebar[hidden]) {
+    grid-template-columns: 1fr;
+}
+
+
+/* ==========================================================
+   TABLE OF CONTENTS
+========================================================== */
+
+.case-study-sidebar {
+    position: sticky;
+    top: 32px;
+}
+
+.case-study-sidebar .section-label {
+    font-size: 0.65rem;
+}
+
+.case-study-sidebar ul {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+}
+
+.case-study-sidebar a {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.case-study-sidebar a:hover {
+    color: var(--accent-light);
+}
+
+
+/* ==========================================================
+   CASE STUDY SECTIONS
+========================================================== */
+
+.case-study-section {
+    padding-block: 32px 48px;
+    border-bottom: 1px solid var(--border-color);
+    scroll-margin-top: 32px;
+}
+
+.case-study-section:first-child {
+    padding-top: 0;
+}
+
+.case-study-section h2 {
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+    letter-spacing: -0.03em;
+
+    margin-bottom: 20px;
+}
+
+.case-study-section p {
+    max-width: 780px;
+
+    color: var(--text-secondary);
+
+    font-size: 1rem;
+    line-height: 1.9;
+
+    margin-bottom: 16px;
+
+    white-space: pre-line;
+}
+
+
+/* ==========================================================
+   FEATURE LISTS
+========================================================== */
+
+.feature-list {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.feature-list li {
+    position: relative;
+
+    padding: 16px 20px 16px 42px;
+
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+
+    color: var(--text-primary);
+
+    font-size: 0.9rem;
+}
+
+.feature-list li::before {
+    content: "✓";
+
+    position: absolute;
+    left: 16px;
+
+    color: var(--accent-light);
+}
+
+
+/* ==========================================================
+   PROJECT GALLERY
+========================================================== */
+
+.project-gallery {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.gallery-item {
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    overflow: hidden;
+}
+
+.gallery-item a {
+    display: block;
+}
+
+.gallery-item img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+
+    background: var(--bg-secondary);
+}
+
+.gallery-item figcaption {
+    padding: 16px;
+
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+
+/* ==========================================================
+   PROJECT NAVIGATION
+========================================================== */
+
+.project-navigation {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    padding-block: 32px 64px;
+}
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .case-study-layout {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .case-study-sidebar {
+        position: static;
+
+        padding: 24px;
+
+        background: var(--bg-card);
+
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-md);
+    }
+
+    .case-study-sidebar ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .project-metadata {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .project-hero {
+        padding-block: 32px;
+    }
+
+    .project-summary {
+        font-size: 1rem;
+    }
+
+    .project-metadata {
+        gap: 20px;
+    }
+
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .case-study-layout {
+        padding-block: 24px;
+    }
+
+}

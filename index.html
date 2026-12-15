@@ -1,62 +1,525 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/969b364b0b.js" crossorigin="anonymous"></script>
+
+    <title>
+    Gabriella Torres-Santiago | Power Platform Developer
+    </title>
+
+    <meta name="description"
+        content="Gabriella Torres-Santiago, Power Platform Developer specializing in Power Apps, Power Automate, Dataverse, enterprise application development, and custom integrations.">
+
+    <meta name="author"
+        content="Gabriella Torres-Santiago">
+
+    <link rel="canonical"
+        href="https://gntorress.github.io/">
+
+    <meta name="theme-color"
+        content="#101310">
+    <!-- ==================== GOOGLE FONTS ==================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- ==================== STYLESHEETS ==================== -->
+
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+
 </head>
+
 <body>
-    <div id="header">
-        <div class="container">
-            <nav>
-                <a href="index.html">
-  <img src="images/logo.png" class="logo" alt="Logo"></a>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="games.html">Games</a></li>
-                </ul>
-            </nav>
-            <div class="header-text">
-                <h1>Hello, I'm <span id="typed-text"></span></h1>
-                <br><p>from Greer, South Carolina</p>
-            </div>            
+
+    <!-- ==================== ACCESSIBILITY ==================== -->
+
+    <a href="#main-content" class="skip-link">
+        Skip to content
+    </a>
+
+
+    <!-- ==================== NAVIGATION ==================== -->
+
+    <!-- ==================== SHARED HEADER ==================== -->
+
+<header class="header" id="site-header">
+
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a href="index.html" class="logo">
+            GT<span>.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="projects.html">Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+</header>
+
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+
+    <main id="main-content">
+
+
+        <!-- ==================== HERO ==================== -->
+
+        <section class="hero container">
+
+            <div class="availability"
+                id="home-availability"
+                data-available="true">
+
+                <span class="status-dot" aria-hidden="true"></span>
+
+                <span id="home-availability-text">
+                    Open to new opportunities
+                </span>
+
+</div>
+            <h1>
+    Hello, I'm
+
+    <span class="hero-name-slot">
+
+        <span class="hero-name-spoken"
+            id="accessible-name">
+            Gabriella Torres-Santiago
+        </span>
+
+        <span class="hero-name-placeholder"
+            id="name-placeholder"
+            aria-hidden="true">
+            Gabriella Torres-Santiago
+        </span>
+
+        <span class="name"
+            id="typed-name"
+            aria-hidden="true">Gabriella Torres-Santiago</span>
+
+    </span>
+</h1>
+
+
+            <!-- Professional title -->
+
+            <h2 id="hero-title">
+
+                Power Platform &amp; Application Developer
+
+            </h2>
+
+
+            <!-- Professional introduction -->
+
+            <p class="hero-description" id="hero-introduction">
+
+                I build enterprise applications, automate complex
+                business processes, and extend low-code solutions
+                with custom development.
+
+            </p>
+
+
+            <!-- Hero buttons -->
+
+            <div class="hero-actions">
+
+                <a href="#work" class="btn btn-primary">
+
+                    Explore my work ↗
+
+                </a>
+
+                <a href="assets/documents/resume.pdf"
+                    class="btn btn-secondary"
+                    id="hero-resume-link"
+                    data-site-resume
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    View résumé ↗
+
+                </a>
+
+            </div>
+
+
+            <!-- Additional information -->
+
+            <div class="hero-details" id="hero-details">
+
+                Greenville, South Carolina 
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== PROFESSIONAL HIGHLIGHTS ==================== -->
+
+        <div class="professional-highlights container"
+            id="professional-highlights">
+
+            <article class="highlight">
+
+                <h3>Enterprise applications</h3>
+
+                <p>
+                    Canvas and model-driven applications
+                    built on Dataverse.
+                </p>
+
+            </article>
+
+
+            <article class="highlight">
+
+                <h3>End-to-end delivery</h3>
+
+                <p>
+                    From data modeling and security
+                    to deployment and handoff.
+                </p>
+
+            </article>
+
+
+            <article class="highlight">
+
+                <h3>Technical leadership</h3>
+
+                <p>
+                    Developer mentoring, documentation,
+                    and shared standards.
+                </p>
+
+            </article>
+
         </div>
+
+
+        <!-- ==================== FEATURED PROJECTS ==================== -->
+
+        <section class="section container" id="work">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        01 / Selected Work
+                    </span>
+
+                    <h2>
+                        Solutions built for real-world use.
+                    </h2>
+
+                    <p>
+                        Selected enterprise applications,
+                        automation workflows, and technical solutions.
+                    </p>
+
+                </div>
+
+                <a href="projects.html" class="text-link">
+
+                    View all projects ↗
+
+                </a>
+
+            </div>
+
+
+            <!--
+                Project cards are dynamically generated
+                using projects.json, data-service.js,
+                projects.js, and main.js.
+
+                Future CMS:
+                Replace the JSON data source with Supabase.
+            -->
+
+            <div class="project-grid"
+                id="featured-projects"
+                aria-busy="true">
+
+                <div class="empty-state">
+
+                    <p>Loading featured projects...</p>
+
+                </div>
+
+            </div>
+
+            <noscript>
+                <p>
+                    JavaScript is required to display featured projects.
+                    <a href="projects.html">View all projects instead.</a>
+                </p>
+            </noscript>
+
+        </section>
+
+
+        <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+
+        
+<!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+
+<section class="section container" id="experience">
+
+    <div class="section-heading">
+
+        <div>
+
+            <span class="section-label">
+                02 / Professional Experience
+            </span>
+
+            <h2>Building solutions that scale.</h2>
+
+            <p>
+                Professional experience in application development,
+                automation, and technical leadership.
+            </p>
+
+        </div>
+
+        <a href="experience.html" class="text-link">
+
+            View full experience ↗
+
+        </a>
+
     </div>
 
-<!-- -----------Javascript----------- -->
-<script>
-// Typewriter functionality
-const text = "Gabriella Torres-Santiago!";
-const speed = 65;
 
-function typeWriter(text, i, fnCallback) {
-    if (i < text.length) {
-        // Add next character to the typed text span
-        document.getElementById("typed-text").innerHTML += text.charAt(i);
-        i++;
-        // Wait before typing the next character
-        setTimeout(function () {
-            typeWriter(text, i, fnCallback);
-        }, speed);
-     } else if (fnCallback) {
-        // Call callback function after text has been fully typed
-        fnCallback();
-    }
-}
+    <!-- Generated dynamically from experience.json -->
 
-// Start the typing effect
-document.addEventListener('DOMContentLoaded', function () {
-    typeWriter(text, 0, function () {
-        console.log("Typing effect completed.");
-    });
-});
-</script>
+    <div class="experience-list"
+        id="experience-list"
+        data-view="compact"
+        aria-busy="true">
 
-</body>
+        <div class="empty-state">
+
+            Loading professional experience...
+
+        </div>
+
+    </div>
+
+    <noscript>
+        <p>
+            <a href="assets/documents/resume.pdf">
+                View my résumé for professional experience.
+            </a>
+        </p>
+    </noscript>
+
+</section>
+
+
+
+        <!-- ==================== ABOUT ==================== -->
+
+        <section class="section container" id="about">
+
+            <span class="section-label">
+
+                03 / About Me
+
+            </span>
+
+            <div class="about-grid">
+
+                <div>
+
+                    <h2>
+
+                        Where creativity meets
+
+                        <span class="accent-text">technology.</span>
+
+                    </h2>
+
+                </div>
+
+
+                <div class="about-content">
+
+                    <p id="home-about-preview">
+
+                        I'm a Power Platform developer with a
+                        background in Computer Science and Creative
+                        Writing. My professional experience focuses
+                        on building enterprise applications,
+                        designing scalable data models, and
+                        automating complex business processes.
+
+                    </p>
+
+                    <p id="about-secondary">
+
+                        Beyond low-code development, I'm interested
+                        in web development, software engineering,
+                        and creating intuitive digital experiences.
+                        I enjoy exploring the intersection of
+                        technical problem-solving and creative design.
+
+                    </p>
+
+
+                    <!-- Featured technical skills -->
+
+                    <div class="skills-list" id="featured-skills">
+
+                        <span class="skill-tag">Power Apps</span>
+
+                        <span class="skill-tag">Power Automate</span>
+
+                        <span class="skill-tag">Dataverse</span>
+
+                        <span class="skill-tag">Dynamics 365</span>
+
+                        <span class="skill-tag">Power Fx</span>
+
+                        <span class="skill-tag">TypeScript</span>
+
+                        <span class="skill-tag">JavaScript</span>
+
+                        <span class="skill-tag">SPFx</span>
+
+                        <span class="skill-tag">REST APIs</span>
+
+                    </div>
+
+                    <a href="about.html" class="text-link">
+
+                        More about me ↗
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== PLAYGROUND ==================== -->
+
+        <section class="section container" id="playground">
+
+            <div class="playground-card">
+
+                <span class="section-label">
+
+                    04 / The Playground
+
+                </span>
+
+                <h2>Always building something.</h2>
+
+                <p id="home-playground-preview">
+
+                    A collection of personal projects, interactive
+                    games, creative coding experiments, and ideas
+                    brought to life through code.
+
+                    A space to explore, experiment, and continue
+                    developing my skills beyond enterprise applications.
+
+                </p>
+
+                <a href="playground.html" class="btn btn-secondary">
+
+                    Explore the playground ↗
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== CONTACT ==================== -->
+
+        <section class="section contact-section container" id="contact">
+
+            <span class="section-label">
+
+                05 / Contact
+
+            </span>
+
+            <h2>Let's build something together.</h2>
+
+            <p id="contact-description">
+
+                I'm open to new opportunities, collaborations,
+                and conversations about application development,
+                automation, and technology.
+
+            </p>
+
+            <a href="contact.html" class="btn btn-primary">
+
+                Get in touch ↗
+
+            </a>
+
+        </section>
+
+    </main>
+
+<!-- ==================== SHARED FOOTER ==================== -->
+
+<footer class="footer" id="site-footer">
+
+    <div class="footer-content container">
+
+        <p>Gabriella Torres-Santiago</p>
+
+        <a href="contact.html">Contact</a>
+
+    </div>
+
+</footer>
+
+
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+
+    <script type="module" src="assets/js/main.js"></script>
+
+    <script type="module" src="assets/js/experience.js"></script>
+
+    <script type="module" src="assets/js/about.js"></script>
+
+    <script type="module" src="assets/js/layout.js"></script>
+
+    </body>
+</html>
+
+    </body>
+
 </html>

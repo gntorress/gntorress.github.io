@@ -1,0 +1,387 @@
+
+/* ==========================================================
+   PAGE INTRODUCTION
+========================================================== */
+
+.experience-intro {
+    padding-top: 96px;
+    padding-bottom: 64px;
+}
+
+.experience-intro h1 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+
+    margin-bottom: 24px;
+}
+
+.experience-intro p {
+    max-width: 750px;
+
+    font-size: 1.1rem;
+    line-height: 1.8;
+
+    color: var(--text-secondary);
+}
+
+.experience-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: 32px;
+}
+
+
+/* ==========================================================
+   CAREER TIMELINE
+========================================================== */
+
+.career-timeline {
+    position: relative;
+
+    gap: 32px;
+    padding-left: 40px;
+    margin-top: 48px;
+}
+
+.career-timeline::before {
+    content: "";
+
+    position: absolute;
+    top: 24px;
+    bottom: 24px;
+    left: 7px;
+
+    width: 1px;
+
+    background: var(--border-color);
+}
+
+.career-timeline .experience-card {
+    position: relative;
+
+    padding: 36px;
+}
+
+.career-timeline .experience-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 38px;
+    left: -40px;
+
+    width: 14px;
+    height: 14px;
+
+    background: var(--bg-primary);
+
+    border: 2px solid var(--accent-light);
+    border-radius: 50%;
+}
+
+.career-timeline .experience-card.current-position {
+    border-color: var(--accent);
+}
+
+.career-timeline .current-position::before {
+    background: var(--accent-light);
+
+    box-shadow: 0 0 14px rgba(163, 196, 160, 0.25);
+}
+
+
+/* ==========================================================
+   JOB HEADINGS
+========================================================== */
+
+.career-timeline .experience-heading h3 {
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    line-height: 1.3;
+}
+
+.job-location {
+    margin-top: 6px;
+
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.job-date-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.current-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+
+    color: var(--accent-light);
+}
+
+.current-label::before {
+    content: "";
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+    background: var(--accent-light);
+}
+
+.career-timeline .experience-description {
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   JOB RESPONSIBILITIES
+========================================================== */
+
+.experience-details {
+    margin-top: 28px;
+    padding-top: 24px;
+
+    border-top: 1px solid var(--border-color);
+}
+
+.experience-details h4 {
+    font-size: 1rem;
+
+    margin-bottom: 16px;
+}
+
+.responsibility-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    list-style: none;
+}
+
+.responsibility-list li {
+    position: relative;
+
+    padding-left: 22px;
+
+    font-size: 0.9rem;
+    line-height: 1.8;
+
+    color: var(--text-secondary);
+}
+
+.responsibility-list li::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 10px;
+
+    width: 5px;
+    height: 5px;
+
+    background: var(--accent-light);
+    border-radius: 50%;
+}
+
+
+/* ==========================================================
+   ACHIEVEMENTS
+========================================================== */
+
+.achievement-list {
+    display: grid;
+    gap: 12px;
+
+    list-style: none;
+}
+
+.achievement-list li {
+    padding: 14px 18px;
+
+    background: var(--bg-secondary);
+
+    border-left: 2px solid var(--accent);
+    border-radius: var(--radius-sm);
+
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+
+/* ==========================================================
+   RELATED PROJECTS
+========================================================== */
+
+.related-projects-list {
+    display: grid;
+    gap: 10px;
+}
+
+.related-project-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 16px;
+    padding: 14px 18px;
+
+    background: var(--bg-secondary);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+
+    font-size: 0.85rem;
+    color: var(--text-primary);
+
+    transition: var(--transition);
+}
+
+.related-project-link:hover {
+    color: var(--accent-light);
+    border-color: var(--accent-light);
+}
+
+.related-project-link span {
+    color: var(--accent-light);
+}
+
+
+/* ==========================================================
+   DEVELOPMENT APPROACH
+========================================================== */
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.approach-card {
+    padding: 28px;
+
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.approach-number {
+    display: block;
+
+    margin-bottom: 24px;
+
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+
+    color: var(--accent-light);
+}
+
+.approach-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+}
+
+.approach-card p {
+    color: var(--text-secondary);
+
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   CONTACT / PROJECT CALLOUT
+========================================================== */
+
+.experience-callout {
+    text-align: center;
+}
+
+.experience-callout p {
+    max-width: 600px;
+
+    margin: 20px auto 32px;
+
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .approach-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .experience-intro {
+        padding-top: 56px;
+        padding-bottom: 40px;
+    }
+
+    .experience-intro p {
+        font-size: 1rem;
+    }
+
+    .career-timeline {
+        padding-left: 24px;
+        gap: 24px;
+    }
+
+    .career-timeline::before {
+        left: 4px;
+    }
+
+    .career-timeline .experience-card {
+        padding: 20px;
+    }
+
+    .career-timeline .experience-card::before {
+        left: -24px;
+        top: 25px;
+
+        width: 10px;
+        height: 10px;
+    }
+
+    .job-date-group {
+        align-items: flex-start;
+    }
+
+    .career-timeline .experience-description {
+        font-size: 0.9rem;
+    }
+
+    .approach-card {
+        padding: 24px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .related-project-link {
+        transition: none;
+    }
+
+}

@@ -1,0 +1,14 @@
+[
+    {
+        "id": "microsoft-pl-900",
+        "title": "Microsoft Certified: Power Platform Fundamentals",
+        "issuer": "Microsoft",
+        "exam_code": "PL-900",
+        "description": "Foundational knowledge of Microsoft Power Platform, business process automation, application development, and platform capabilities.",
+        "issued_date": null,
+        "credential_url": null,
+        "badge_image": null,
+        "published": true,
+        "display_order": 1
+    }
+]

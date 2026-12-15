@@ -1,0 +1,450 @@
+
+/* ==========================================================
+   PAGE INTRODUCTION
+========================================================== */
+
+.about-intro {
+    padding-top: 96px;
+    padding-bottom: 80px;
+}
+
+.about-intro h1 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    margin-bottom: 48px;
+}
+
+
+/* ==========================================================
+   BIOGRAPHY
+========================================================== */
+
+.bio-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 64px;
+}
+
+.bio-layout:has(.profile-photo) {
+    grid-template-columns: 1.5fr 1fr;
+}
+
+.bio-content {
+    max-width: 800px;
+}
+
+.bio-content h2 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    margin-bottom: 24px;
+    letter-spacing: -0.03em;
+}
+
+.bio-content p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.bio-location {
+    color: var(--accent-light);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 28px;
+}
+
+.bio-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+
+/* ==========================================================
+   OPTIONAL PROFILE PHOTO
+========================================================== */
+
+.profile-photo {
+    max-width: 350px;
+    justify-self: end;
+    width: 100%;
+}
+
+.profile-photo img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+.profile-photo figcaption {
+    margin-top: 12px;
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+
+/* ==========================================================
+   SHARED SECTION DESCRIPTIONS
+========================================================== */
+
+.about-section-description {
+    max-width: 700px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   TECHNICAL EXPERTISE
+========================================================== */
+
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.expertise-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 28px;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    transition: var(--transition);
+}
+
+.expertise-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+}
+
+.expertise-number {
+    display: block;
+    margin-bottom: 20px;
+    color: var(--accent-light);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+}
+
+.expertise-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.expertise-card p {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+.expertise-card .skills-list {
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-top: 24px;
+}
+
+
+/* ==========================================================
+   EDUCATION
+========================================================== */
+
+.education-list {
+    display: grid;
+    gap: 24px;
+}
+
+.education-card {
+    padding: 36px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.education-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.education-card h3 {
+    font-size: clamp(1.3rem, 3vw, 1.65rem);
+    margin-bottom: 12px;
+}
+
+.institution-name {
+    color: var(--accent-light);
+    font-size: 0.95rem;
+}
+
+.education-meta {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-top: 8px;
+}
+
+.graduation-date {
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+}
+
+.education-description {
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-top: 24px;
+}
+
+.coursework-section {
+    border-top: 1px solid var(--border-color);
+    margin-top: 28px;
+    padding-top: 24px;
+}
+
+.coursework-section h4 {
+    font-size: 1rem;
+}
+
+.coursework-section .skills-list {
+    margin-bottom: 0;
+}
+
+
+/* ==========================================================
+   CERTIFICATIONS
+========================================================== */
+
+.certification-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.certification-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.certification-code {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    margin-bottom: 24px;
+
+    background: var(--bg-secondary);
+    border: 1px solid var(--accent);
+    border-radius: var(--radius-sm);
+
+    color: var(--accent-light);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+}
+
+.certification-card h3 {
+    font-size: 1.3rem;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.certification-issuer {
+    color: var(--accent-light);
+    font-size: 0.85rem;
+}
+
+.certification-description {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+    margin-block: 20px;
+}
+
+.certification-date {
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+}
+
+.certification-image {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.certification-card .text-link {
+    margin-top: 20px;
+}
+
+
+/* ==========================================================
+   CURRENT LEARNING
+========================================================== */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.learning-card {
+    padding: 28px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-card);
+}
+
+.learning-number {
+    display: block;
+    color: var(--accent-light);
+    font-family: var(--font-mono);
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.learning-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+}
+
+.learning-card p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   PERSONAL INTERESTS
+========================================================== */
+
+.personal-card {
+    padding: 48px;
+    background: linear-gradient(
+        135deg,
+        var(--bg-card),
+        var(--bg-primary)
+    );
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+.personal-card p {
+    max-width: 750px;
+    margin-top: 24px;
+    color: var(--text-secondary);
+    line-height: 1.9;
+}
+
+
+/* ==========================================================
+   CONTACT
+========================================================== */
+
+.about-contact {
+    text-align: center;
+}
+
+.about-contact p {
+    max-width: 600px;
+    margin: 20px auto 32px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 1000px) {
+
+    .expertise-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .bio-layout:has(.profile-photo) {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .profile-photo {
+        justify-self: start;
+        max-width: 280px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about-intro {
+        padding-top: 56px;
+        padding-bottom: 48px;
+    }
+
+    .about-intro h1 {
+        margin-bottom: 28px;
+    }
+
+    .expertise-grid,
+    .certification-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .expertise-card,
+    .education-card,
+    .certification-card,
+    .learning-card,
+    .personal-card {
+        padding: 24px;
+    }
+
+    .bio-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .expertise-card {
+        transition: none;
+    }
+
+    .expertise-card:hover {
+        transform: none;
+    }
+
+}

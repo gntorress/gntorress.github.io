@@ -1,0 +1,512 @@
+
+/* ==========================================================
+   ARCADE INTRODUCTION
+========================================================== */
+
+.arcade-intro {
+    padding-top: 48px;
+    padding-bottom: 64px;
+}
+
+.arcade-back {
+    margin-bottom: 40px;
+}
+
+.arcade-intro h1 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    margin-bottom: 24px;
+}
+
+.arcade-intro p {
+    max-width: 750px;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.arcade-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+
+/* ==========================================================
+   GAME PANELS
+========================================================== */
+
+.game-section {
+    padding-block: 48px;
+    scroll-margin-top: 24px;
+}
+
+.game-panel {
+    padding: 36px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+.game-panel h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 16px;
+}
+
+.game-description {
+    max-width: 750px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.game-note {
+    margin-top: 12px;
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    line-height: 1.7;
+}
+
+
+/* ==========================================================
+   SCOREBOARD
+========================================================== */
+
+.game-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-block: 28px;
+}
+
+.game-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 20px 24px;
+
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+.stat-label {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+}
+
+.stat-value {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--accent-light);
+}
+
+
+/* ==========================================================
+   PROGRESS BAR
+========================================================== */
+
+.game-progress {
+    display: block;
+
+    width: 100%;
+    height: 8px;
+
+    margin-bottom: 24px;
+
+    appearance: none;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+
+    background: var(--border-color);
+}
+
+.game-progress::-webkit-progress-bar {
+    background: var(--border-color);
+}
+
+.game-progress::-webkit-progress-value {
+    background: var(--accent-light);
+    border-radius: 10px;
+}
+
+.game-progress::-moz-progress-bar {
+    background: var(--accent-light);
+    border-radius: 10px;
+}
+
+
+/* ==========================================================
+   CATCH THE BUTTON
+========================================================== */
+
+.game-container {
+    position: relative;
+
+    width: 100%;
+    height: 380px;
+
+    overflow: hidden;
+
+    background-color: var(--bg-primary);
+
+    background-image: radial-gradient(
+        var(--border-color) 1px,
+        transparent 1px
+    );
+
+    background-size: 24px 24px;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+}
+
+#click-me {
+    position: absolute;
+
+    max-width: calc(100% - 24px);
+
+    padding: 14px 22px;
+
+    background: var(--accent-light);
+    color: var(--bg-primary);
+
+    border: none;
+    border-radius: var(--radius-sm);
+
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    touch-action: manipulation;
+
+    transition: box-shadow var(--transition);
+}
+
+#click-me:hover {
+    box-shadow: 0 0 24px rgba(163, 196, 160, 0.25);
+}
+
+#click-me:active {
+    background: var(--text-primary);
+}
+
+#click-me:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+
+/* ==========================================================
+   RAINBOW CELEBRATION
+========================================================== */
+
+/* Rainbow colors without flashing the entire playing area. */
+
+.game-container.party-mode {
+    background-image: linear-gradient(
+        135deg,
+        #38263C,
+        #263A50,
+        #24483A,
+        #54452A
+    );
+
+    border-color: var(--accent-light);
+}
+
+#click-me.rainbow {
+    background: linear-gradient(
+        120deg,
+        #F2B3C2,
+        #F4D39B,
+        #B8D7AC,
+        #ABCBE8,
+        #CDB5E7
+    );
+
+    color: #101310;
+}
+
+.motion-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 24px;
+
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.motion-option input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--accent-light);
+}
+
+
+/* ==========================================================
+   MEMORY MATCH GAME
+========================================================== */
+
+.memory-game {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+
+    width: 100%;
+    max-width: 650px;
+
+    margin: 32px auto;
+}
+
+.memory-card {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 0;
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    padding: 0;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #263B2A,
+        var(--bg-secondary)
+    );
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+
+    color: var(--accent-light);
+
+    cursor: pointer;
+    touch-action: manipulation;
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.memory-card:hover:not(.matched) {
+    transform: translateY(-3px);
+    border-color: var(--accent-light);
+}
+
+.card-back {
+    font-family: var(--font-mono);
+    font-size: clamp(1.2rem, 4vw, 2rem);
+    font-weight: 500;
+}
+
+.card-front {
+    display: none;
+
+    position: absolute;
+    inset: 0;
+
+    align-items: center;
+    justify-content: center;
+
+    background: var(--bg-secondary);
+}
+
+.card-image {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.card-fallback {
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+}
+
+
+/* Flipped cards */
+
+.memory-card.flipped .card-back {
+    display: none;
+}
+
+.memory-card.flipped .card-front {
+    display: flex;
+}
+
+
+/* Matched cards */
+
+.memory-card.matched {
+    border: 3px solid var(--accent-light);
+
+    box-shadow: 0 0 16px rgba(163, 196, 160, 0.15);
+
+    cursor: default;
+}
+
+.memory-card.matched::after {
+    content: "✓";
+
+    position: absolute;
+    right: 5px;
+    top: 5px;
+
+    padding: 2px 6px;
+
+    background: var(--accent-light);
+    color: var(--bg-primary);
+
+    border-radius: 4px;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+
+/* ==========================================================
+   GAME CONTROLS
+========================================================== */
+
+.game-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 16px;
+    margin-top: 24px;
+}
+
+#click-status,
+#match-status {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+#match-status.game-complete,
+#click-status.game-complete {
+    color: var(--accent-light);
+    font-weight: 600;
+}
+
+
+/* ==========================================================
+   RETURN TO PLAYGROUND
+========================================================== */
+
+.arcade-contact {
+    text-align: center;
+}
+
+.arcade-contact p {
+    max-width: 600px;
+    margin: 20px auto 28px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 600px) {
+
+    .arcade-intro {
+        padding-top: 32px;
+        padding-bottom: 48px;
+    }
+
+    .arcade-intro p {
+        font-size: 1rem;
+    }
+
+    .game-section {
+        padding-block: 32px;
+    }
+
+    .game-panel {
+        padding: 18px;
+    }
+
+    .game-container {
+        height: 300px;
+    }
+
+    .game-stats {
+        gap: 10px;
+    }
+
+    .game-stat {
+        padding: 14px;
+    }
+
+    .stat-label {
+        font-size: 0.6rem;
+    }
+
+    .stat-value {
+        font-size: 1.6rem;
+    }
+
+    .memory-game {
+        gap: 8px;
+    }
+
+    .memory-card {
+        border-radius: var(--radius-sm);
+    }
+
+    .game-controls {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #click-me {
+        padding: 12px 16px;
+        font-size: 0.8rem;
+    }
+
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .memory-card,
+    #click-me {
+        transition: none;
+    }
+
+    .memory-card:hover:not(.matched) {
+        transform: none;
+    }
+
+}
