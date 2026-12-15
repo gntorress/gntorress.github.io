@@ -1,49 +1,120 @@
 
-function initializeTyping() {
+/* ==========================================================
+   DYNAMIC NAME TYPING ANIMATION
+========================================================== */
 
-    const nameElement = document.getElementById("typed-name");
+export function initializeTyping(name) {
 
-    if (!nameElement) return;
+    const typedName = document.getElementById("typed-name");
 
-    const fullName = nameElement.textContent.trim();
+    const placeholder = document.getElementById("name-placeholder");
 
-    const prefersReducedMotion = window.matchMedia(
+    const accessibleName = document.getElementById("accessible-name");
+
+    if (!typedName) return;
+
+
+    /* ==================== NAME ==================== */
+
+    const fullName =
+        typeof name === "string" && name.trim()
+            ? name.trim()
+            : typedName.textContent.trim();
+
+    if (!fullName) return;
+
+
+    /* Reserve space for the full name. */
+
+    if (placeholder) {
+
+        placeholder.textContent = fullName;
+
+    }
+
+
+    /* Screen readers receive the complete name. */
+
+    if (accessibleName) {
+
+        accessibleName.textContent = fullName;
+
+    }
+
+
+    /* ==================== ACCESSIBILITY ==================== */
+
+    const reducedMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)"
-    ).matches;
+    );
 
-    if (prefersReducedMotion) return;
 
-    let index = 0;
+    if (reducedMotion.matches) {
+
+        typedName.textContent = fullName;
+
+        return;
+
+    }
+
+
+    /* ==================== ANIMATION SETTINGS ==================== */
 
     const typingSpeed = 75;
+
     const startDelay = 400;
 
-    nameElement.textContent = "";
-    nameElement.classList.add("typing-cursor");
+    const cursorDuration = 3000;
+
+    const characters = Array.from(fullName);
+
+    let characterIndex = 0;
+
+
+    /* ==================== PREPARE ANIMATION ==================== */
+
+    typedName.textContent = "";
+
+    typedName.classList.add("is-typing");
+
+
+    /* ==================== TYPE CHARACTERS ==================== */
 
     function typeCharacter() {
 
-        if (index < fullName.length) {
+        if (reducedMotion.matches) {
 
-            nameElement.textContent += fullName.charAt(index);
+            typedName.textContent = fullName;
 
-            index++;
+            typedName.classList.remove("is-typing");
+
+            return;
+
+        }
+
+        if (characterIndex < characters.length) {
+
+            typedName.textContent += characters[characterIndex];
+
+            characterIndex++;
 
             setTimeout(typeCharacter, typingSpeed);
 
         } else {
 
-            // Stop the blinking cursor after a few seconds.
             setTimeout(() => {
-                nameElement.classList.remove("typing-cursor");
-            }, 3000);
+
+                typedName.classList.remove("is-typing");
+
+            }, cursorDuration);
 
         }
 
     }
 
+
+    /* ==================== START ANIMATION ==================== */
+
     setTimeout(typeCharacter, startDelay);
 
 }
-
-document.addEventListener("DOMContentLoaded", initializeTyping);

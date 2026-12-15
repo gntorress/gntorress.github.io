@@ -7,11 +7,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Gabriella Torres-Santiago | Power Platform &amp; Application Developer</title>
+    <title>
+    Gabriella Torres-Santiago | Power Platform Developer
+    </title>
 
     <meta name="description"
-        content="Power Platform and application developer specializing in enterprise applications, Dataverse architecture, business process automation, and custom development.">
+        content="Gabriella Torres-Santiago, Power Platform Developer specializing in Power Apps, Power Automate, Dataverse, enterprise application development, and custom integrations.">
 
+    <meta name="author"
+        content="Gabriella Torres-Santiago">
+
+    <link rel="canonical"
+        href="https://gntorress.github.io/">
+
+    <meta name="theme-color"
+        content="#101310">
     <!-- ==================== GOOGLE FONTS ==================== -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,6 +38,7 @@
     <link rel="stylesheet" href="assets/css/components.css">
     <link rel="stylesheet" href="assets/css/home.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 
 </head>
 
@@ -42,41 +53,24 @@
 
     <!-- ==================== NAVIGATION ==================== -->
 
-    <header class="header">
+    <!-- ==================== SHARED HEADER ==================== -->
 
-        <nav class="navbar container" aria-label="Main navigation">
+<header class="header" id="site-header">
 
-            <a href="index.html" class="logo" aria-label="Homepage">
-                GT<span>.</span>
-            </a>
+    <nav class="navbar container" aria-label="Main navigation">
 
-            <ul class="nav-links">
+        <a href="index.html" class="logo">
+            GT<span>.</span>
+        </a>
 
-                <li><a href="about.html">About</a></li>
+        <ul class="nav-links">
+            <li><a href="projects.html">Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
 
-                <li><a href="projects.html">Work</a></li>
+    </nav>
 
-                <li><a href="experience.html">Experience</a></li>
-
-                <li><a href="playground.html">Playground</a></li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
-            <a href="assets/documents/gtorres_resume_26.pdf"
-                class="btn btn-secondary nav-resume"
-                id="resume-link"
-                target="_blank"
-                rel="noopener">
-
-                Résumé ↗
-
-            </a>
-
-        </nav>
-
-    </header>
+</header>
 
 
     <!-- ==================== MAIN CONTENT ==================== -->
@@ -88,34 +82,39 @@
 
         <section class="hero container">
 
-            <div class="availability" id="availability">
+            <div class="availability"
+                id="home-availability"
+                data-available="true">
 
-                <span class="status-dot"></span>
+                <span class="status-dot" aria-hidden="true"></span>
 
-                Open to new opportunities
-
-            </div>
-
-
-            <!-- Typed-out name -->
-
-            <h1 aria-label="Hello, I'm Gabriella Torres-Santiago">
-
-                Hello, I'm
-
-                <span class="name-wrapper" aria-hidden="true">
-
-                    <span class="name-placeholder">
-                        Gabriella Torres-Santiago
-                    </span>
-
-                    <span class="name" id="typed-name">
-                        Gabriella Torres-Santiago
-                    </span>
-
+                <span id="home-availability-text">
+                    Open to new opportunities
                 </span>
 
-            </h1>
+</div>
+            <h1>
+    Hello, I'm
+
+    <span class="hero-name-slot">
+
+        <span class="hero-name-spoken"
+            id="accessible-name">
+            Gabriella Torres-Santiago
+        </span>
+
+        <span class="hero-name-placeholder"
+            id="name-placeholder"
+            aria-hidden="true">
+            Gabriella Torres-Santiago
+        </span>
+
+        <span class="name"
+            id="typed-name"
+            aria-hidden="true">Gabriella Torres-Santiago</span>
+
+    </span>
+</h1>
 
 
             <!-- Professional title -->
@@ -129,7 +128,7 @@
 
             <!-- Professional introduction -->
 
-            <p class="hero-description" id="hero-description">
+            <p class="hero-description" id="hero-introduction">
 
                 I build enterprise applications, automate complex
                 business processes, and extend low-code solutions
@@ -148,11 +147,12 @@
 
                 </a>
 
-                <a href="assets/documents/gtorres_resume_26.pdf"
+                <a href="assets/documents/resume.pdf"
                     class="btn btn-secondary"
                     id="hero-resume-link"
+                    data-site-resume
                     target="_blank"
-                    rel="noopener">
+                    rel="noopener noreferrer">
 
                     View résumé ↗
 
@@ -165,11 +165,8 @@
 
             <div class="hero-details" id="hero-details">
 
-                South Carolina, USA
+                Greenville, South Carolina 
 
-                <span>/</span>
-
-                Microsoft PL-900 Certified
 
             </div>
 
@@ -332,7 +329,7 @@
 
     <noscript>
         <p>
-            <a href="assets/documents/gtorres_resume_26.pdf">
+            <a href="assets/documents/resume.pdf">
                 View my résumé for professional experience.
             </a>
         </p>
@@ -369,7 +366,7 @@
 
                 <div class="about-content">
 
-                    <p id="about-summary">
+                    <p id="home-about-preview">
 
                         I'm a Power Platform developer with a
                         background in Computer Science and Creative
@@ -442,7 +439,7 @@
 
                 <h2>Always building something.</h2>
 
-                <p id="playground-description">
+                <p id="home-playground-preview">
 
                     A collection of personal projects, interactive
                     games, creative coding experiments, and ideas
@@ -494,82 +491,35 @@
 
     </main>
 
+<!-- ==================== SHARED FOOTER ==================== -->
 
-    <!-- ==================== FOOTER ==================== -->
+<footer class="footer" id="site-footer">
 
-    <footer class="footer">
+    <div class="footer-content container">
 
-        <div class="footer-content container">
+        <p>Gabriella Torres-Santiago</p>
 
-            <div>
+        <a href="contact.html">Contact</a>
 
-                <a href="index.html" class="logo"
-                    aria-label="Homepage">
+    </div>
 
-                    GT<span>.</span>
+</footer>
 
-                </a>
-
-                <p>
-                    Designed and developed by
-                    Gabriella Torres-Santiago.
-                </p>
-
-                <p>
-                    &copy; <span id="current-year">2026</span>
-                    Gabriella Torres-Santiago
-                </p>
-
-            </div>
-
-
-            <div class="footer-links">
-
-                <a href="https://github.com/gntorress"
-                    target="_blank"
-                    rel="noopener">
-
-                    GitHub ↗
-
-                </a>
-
-                <a href="https://www.linkedin.com/in/gntorress/"
-                    target="_blank"
-                    rel="noopener">
-
-                    LinkedIn ↗
-
-                </a>
-
-                <a href="contact.html">
-
-                    Contact ↗
-
-                </a>
-
-                <a href="#main-content">
-
-                    Back to top ↑
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </footer>
 
 
     <!-- ==================== JAVASCRIPT ==================== -->
 
-    <script src="assets/js/typing.js" defer></script>
+    <script type="module" src="assets/js/main.js"></script>
 
-<script type="module" src="assets/js/main.js"></script>
+    <script type="module" src="assets/js/experience.js"></script>
 
-<script type="module" src="assets/js/experience.js"></script>
+    <script type="module" src="assets/js/about.js"></script>
 
-<script type="module" src="assets/js/about.js"></script>
+    <script type="module" src="assets/js/layout.js"></script>
 
-</body>
+    </body>
+</html>
+
+    </body>
 
 </html>

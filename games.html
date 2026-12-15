@@ -28,6 +28,7 @@
     <link rel="stylesheet" href="assets/css/components.css">
     <link rel="stylesheet" href="assets/css/games.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 
 </head>
 
@@ -40,44 +41,24 @@
 
     <!-- ==================== NAVIGATION ==================== -->
 
-    <header class="header">
+    <!-- ==================== SHARED HEADER ==================== -->
 
-        <nav class="navbar container" aria-label="Main navigation">
+<header class="header" id="site-header">
 
-            <a href="index.html" class="logo" aria-label="Homepage">
-                GT<span>.</span>
-            </a>
+    <nav class="navbar container" aria-label="Main navigation">
 
-            <ul class="nav-links">
+        <a href="index.html" class="logo">
+            GT<span>.</span>
+        </a>
 
-                <li><a href="projects.html">Work</a></li>
+        <ul class="nav-links">
+            <li><a href="projects.html">Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
 
-                <li><a href="experience.html">Experience</a></li>
+    </nav>
 
-                <li><a href="about.html">About</a></li>
-
-                <li>
-                    <a href="playground.html" class="active">
-                        Playground
-                    </a>
-                </li>
-
-                <li><a href="contact.html">Contact</a></li>
-
-            </ul>
-
-            <a href="assets/documents/gtorres_resume_26.pdf"
-                class="btn btn-secondary nav-resume"
-                target="_blank"
-                rel="noopener">
-
-                Résumé ↗
-
-            </a>
-
-        </nav>
-
-    </header>
+</header>
 
 
     <!-- ==================== MAIN CONTENT ==================== -->
@@ -382,56 +363,19 @@
 
     <!-- ==================== FOOTER ==================== -->
 
-    <footer class="footer">
+    <!-- ==================== SHARED FOOTER ==================== -->
 
-        <div class="footer-content container">
+<footer class="footer" id="site-footer">
 
-            <div>
+    <div class="footer-content container">
 
-                <a href="index.html" class="logo"
-                    aria-label="Homepage">
+        <p>Gabriella Torres-Santiago</p>
 
-                    GT<span>.</span>
+        <a href="contact.html">Contact</a>
 
-                </a>
+    </div>
 
-                <p>
-                    Designed and developed by
-                    Gabriella Torres-Santiago.
-                </p>
-
-                <p>
-                    &copy; <span id="current-year">2026</span>
-                    Gabriella Torres-Santiago
-                </p>
-
-            </div>
-
-            <div class="footer-links">
-
-                <a href="https://github.com/gntorress"
-                    target="_blank" rel="noopener">
-
-                    GitHub ↗
-
-                </a>
-
-                <a href="https://www.linkedin.com/in/gntorress/"
-                    target="_blank" rel="noopener">
-
-                    LinkedIn ↗
-
-                </a>
-
-                <a href="contact.html">Contact ↗</a>
-
-                <a href="#main-content">Back to top ↑</a>
-
-            </div>
-
-        </div>
-
-    </footer>
+</footer>
 
 
     <!-- JavaScript -->
@@ -439,6 +383,8 @@
     <script type="module" src="assets/js/main.js"></script>
 
     <script src="assets/js/games.js" defer></script>
+    
+    <script type="module" src="assets/js/layout.js"></script>
 
 </body>
 

@@ -126,3 +126,13 @@ export async function getPlayground() {
     return getPublishedContent("playground.json");
 
 }
+
+/* ==========================================================
+   WEBSITE SETTINGS
+========================================================== */
+
+export async function getSettings() {
+
+    return fetchData("settings.json");
+
+}

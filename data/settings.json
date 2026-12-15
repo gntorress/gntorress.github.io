@@ -1,0 +1,96 @@
+{
+    "site": {
+        "name": "Gabriella Torres-Santiago",
+        "logo": "GTS",
+        "professional_title": "Power Platform & Application Developer",
+        "location": "Greenville, South Carolina",
+        "description": "Power Platform developer focused on enterprise applications, automation, and custom development.",
+        "resume_url": "assets/documents/resume.pdf"
+    },
+
+    "availability": {
+        "available": true,
+        "message": "Open to new opportunities"
+    },
+
+    "contact": {
+        "email": "gtorres7456@outlook.com",
+        "linkedin": "https://www.linkedin.com/in/gntorress/",
+        "github": "https://github.com/gntorress"
+    },
+
+    "navigation": [
+        {
+            "label": "About",
+            "url": "about.html",
+            "related_pages": [],
+            "visible": true
+        },
+        {
+            "label": "Experience",
+            "url": "experience.html",
+            "related_pages": [],
+            "visible": true
+        },
+        {
+            "label": "Work",
+            "url": "projects.html",
+            "related_pages": ["project.html"],
+            "visible": true
+        },
+        {
+            "label": "Playground",
+            "url": "playground.html",
+            "related_pages": ["games.html"],
+            "visible": true
+        },
+        {
+            "label": "Contact",
+            "url": "contact.html",
+            "related_pages": [],
+            "visible": true
+        }
+    ],
+
+    "footer": {
+        "description": "Designed and developed by Gabriella Torres-Santiago.",
+        "show_github": true,
+        "show_linkedin": true,
+        "show_contact": true,
+        "show_back_to_top": true
+    },
+
+    "content": {
+        "home": {
+            "introduction": "I build intuitive applications, automate complex business processes, and develop thoughtful digital experiences through enterprise platforms and custom development.",
+            "about_preview": "With a background in Computer Science and Creative Writing, I bring together technical problem-solving, creativity, and user-focused development.",
+            "playground_preview": "A collection of personal projects, interactive experiments, and creative coding adventures."
+        },
+
+        "about": {
+            "heading": "Hi, I'm Gabriella.",
+            "primary": "I'm a Power Platform and application developer with a Bachelor of Science in Computer Science and a minor in Creative Writing from the University of South Carolina Upstate.",
+            "secondary": "My professional experience centers on developing enterprise applications, designing structured data models, automating complex business processes, and extending Microsoft Power Platform with custom development.",
+            "tertiary": "I enjoy working at the intersection of technology and creativity. Beyond my professional work, I'm interested in web development, software engineering, and designing digital experiences that are both functional and intuitive.",
+            "personal_description": "Outside of enterprise development, I enjoy creative writing, storytelling, gaming, and experimenting with interactive digital experiences. My interest in creativity influences how I approach problem-solving, design, and application development.",
+            "interests": [
+                "Creative Writing",
+                "Storytelling",
+                "Gaming",
+                "Creative Coding",
+                "UI Design"
+            ]
+        },
+
+        "playground": {
+            "introduction": "A space for experimentation, creative coding, and ideas that don't necessarily need a business requirement.",
+            "secondary_description": "Here, I explore new technologies, build interactive experiences, and create things simply because I enjoy making them.",
+            "future_description": "I'm continuing to explore web applications, interactive interfaces, creative coding, and full-stack development. This space will grow alongside my skills and curiosity."
+        },
+
+        "contact": {
+            "introduction": "Whether you're interested in working together, discussing an opportunity, or simply connecting, I'd love to hear from you.",
+            "opportunities_description": "I'm interested in opportunities that allow me to apply my existing enterprise development experience while continuing to grow as an application developer."
+        }
+    }
+}

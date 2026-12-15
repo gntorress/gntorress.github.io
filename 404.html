@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Page Not Found | Gabriella Torres-Santiago</title>
+
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" type="image/svg+xml"
+        href="/assets/images/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/css/variables.css">
+    <link rel="stylesheet" href="/assets/css/global.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
+
+    <style>
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .error-main {
+            flex: 1;
+            display: grid;
+            place-items: center;
+            padding-block: 80px;
+        }
+
+        .error-content {
+            text-align: center;
+            max-width: 650px;
+        }
+
+        .error-code {
+            font-family: var(--font-mono);
+            font-size: clamp(6rem, 18vw, 12rem);
+            font-weight: 600;
+            line-height: 1.1;
+            color: var(--accent-light);
+            margin-block: 20px;
+        }
+
+        .error-content h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 20px;
+        }
+
+        .error-content p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 32px;
+        }
+
+        .error-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .error-footer {
+            text-align: center;
+            padding: 28px;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="/" class="logo" aria-label="Homepage">
+                GT<span>.</span>
+            </a>
+
+            <a href="/" class="text-link">
+                Back to homepage ↗
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main class="error-main container">
+
+        <div class="error-content">
+
+            <span class="section-label">
+                Error / Page Not Found
+            </span>
+
+            <div class="error-code" aria-hidden="true">
+                404
+            </div>
+
+            <h1>A little lost.</h1>
+
+            <p>
+                The page you're looking for may have been
+                moved, deleted, or never existed.
+                Let's get you back on track.
+            </p>
+
+            <div class="error-actions">
+
+                <a href="/" class="btn btn-primary">
+                    Return home ↗
+                </a>
+
+                <a href="/projects.html"
+                    class="btn btn-secondary">
+
+                    Explore my work
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="error-footer">
+        Gabriella Torres-Santiago
+    </footer>
+
+</body>
+
+</html>
