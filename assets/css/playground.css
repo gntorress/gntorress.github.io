@@ -270,7 +270,6 @@
 }
 
 .lab-future-card p {
-    max-width: 650px;
     color: var(--text-secondary);
     line-height: 1.8;
 }
