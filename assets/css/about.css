@@ -32,7 +32,8 @@
 }
 
 .bio-content {
-    max-width: 800px;
+    display: flex;
+    flex-direction: column;
 }
 
 .bio-content h2 {
@@ -98,7 +99,6 @@
 ========================================================== */
 
 .about-section-description {
-    max-width: 700px;
     margin-top: 16px;
     margin-bottom: 32px;
     color: var(--text-secondary);
@@ -353,7 +353,6 @@
 }
 
 .personal-card p {
-    max-width: 750px;
     margin-top: 24px;
     color: var(--text-secondary);
     line-height: 1.9;
