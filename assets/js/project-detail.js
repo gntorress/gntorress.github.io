@@ -164,12 +164,20 @@ function renderCover(project) {
 
     const url = getSafeUrl(project.cover_image);
 
-    if (!url) return;
+    if (!url) {
+
+        cover.hidden = true;
+
+        return;
+
+    }
 
     image.alt = `${project.title} preview`;
 
     image.addEventListener("error", () => {
+
         cover.hidden = true;
+
     }, { once: true });
 
     image.src = url;
@@ -191,13 +199,25 @@ function renderMetadata(project) {
 
     const metadata = [
 
-        { label: "Organization", value: project.organization },
+        {
+            label: "Organization",
+            value: project.organization
+        },
 
-        { label: "Project type", value: project.category },
+        {
+            label: "Project type",
+            value: project.category
+        },
 
-        { label: "My role", value: project.role },
+        {
+            label: "My role",
+            value: project.role
+        },
 
-        { label: "Status", value: project.status }
+        {
+            label: "Status",
+            value: project.status
+        }
 
     ];
 
@@ -237,6 +257,7 @@ function renderMetadata(project) {
 ========================================================== */
 
 let sectionCount = 0;
+
 
 function createSection(id, title) {
 
@@ -342,7 +363,7 @@ function renderFeatures(features) {
    IMAGE GALLERY
 ========================================================== */
 
-function renderGallery(images) {
+function renderGallery(images, disclaimerText) {
 
     if (!Array.isArray(images) || images.length === 0) return;
 
@@ -354,6 +375,8 @@ function renderGallery(images) {
 
     images.forEach(item => {
 
+        if (!item) return;
+
         const url = getSafeUrl(item.src);
 
         if (!url) return;
@@ -363,6 +386,8 @@ function renderGallery(images) {
 
         figure.className = "gallery-item";
 
+
+        // Allow visitors to open the full-size screenshot.
 
         const link = document.createElement("a");
 
@@ -387,6 +412,8 @@ function renderGallery(images) {
         figure.appendChild(link);
 
 
+        // Optional image caption.
+
         if (item.caption) {
 
             const caption = document.createElement("figcaption");
@@ -403,10 +430,34 @@ function renderGallery(images) {
     });
 
 
+    // Do not create an empty gallery section.
+
     if (!gallery.children.length) return;
 
 
     const section = createSection("gallery", "Project gallery");
+
+
+    // Optional gallery disclaimer.
+    // Displayed directly below the section heading.
+
+    if (
+        typeof disclaimerText === "string" &&
+        disclaimerText.trim()
+    ) {
+
+        const disclaimer = document.createElement("p");
+
+        disclaimer.className = "gallery-disclaimer";
+
+        disclaimer.textContent = disclaimerText;
+
+        section.appendChild(disclaimer);
+
+    }
+
+
+    // Append the screenshots after the disclaimer.
 
     section.appendChild(gallery);
 
@@ -426,12 +477,16 @@ function renderCaseStudy(project) {
     sectionCount = 0;
 
 
+    // Overview
+
     renderTextSection(
         "overview",
         "Overview",
         project.overview || project.description || project.summary
     );
 
+
+    // Challenge
 
     renderTextSection(
         "challenge",
@@ -440,12 +495,16 @@ function renderCaseStudy(project) {
     );
 
 
+    // Responsibilities
+
     renderTextSection(
         "role",
         "My role",
         project.responsibilities || project.role
     );
 
+
+    // Architecture and implementation
 
     renderTextSection(
         "implementation",
@@ -454,8 +513,12 @@ function renderCaseStudy(project) {
     );
 
 
+    // Key features
+
     renderFeatures(project.features);
 
+
+    // Outcome
 
     renderTextSection(
         "outcome",
@@ -464,8 +527,24 @@ function renderCaseStudy(project) {
     );
 
 
-    renderGallery(project.gallery);
+    // Optional improvements
 
+    renderTextSection(
+        "improvements",
+        "Improvements",
+        project.improvements
+    );
+
+
+    // Image gallery and optional disclaimer
+
+    renderGallery(
+        project.gallery,
+        project.gallery_disclaimer
+    );
+
+
+    // Hide the sidebar if no sections exist.
 
     document.getElementById("case-study-sidebar").hidden =
         contentsList.children.length === 0;
