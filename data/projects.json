@@ -1,4 +1,3 @@
-
 [
     {
         "id": "case-management-system",
@@ -13,28 +12,30 @@
 
         "overview": "An enterprise case management solution developed using Dynamics 365 and Microsoft Power Platform. The system provides a centralized environment for managing cases throughout their lifecycle, from initial submission to resolution.",
 
-        "challenge": "The solution needed to centralize case information, automate administrative processes, and provide visibility into case statuses while maintaining structured data relationships.",
+        "challenge": "The university Help Desk previously managed support cases through a SharePoint list connected to Power Automate for email notifications. As the Help Desk's operational needs grew, the limitations of a list-based solution became increasingly apparent. Technicians lacked a dedicated interface for managing cases, navigating case details, and monitoring their progress. Reporting was also limited by the existing data structure. The department requested a centralized case management application that would provide a more structured approach to tracking support requests, managing case assignments, and reporting on Help Desk operations.",
 
-        "implementation": "The solution was built using Dynamics 365 and custom Dataverse tables. Power Automate supports automated case routing and status notifications, while Power Apps and JavaScript extend the solution's functionality.",
-
+        "implementation": "Developed a case management solution within Dynamics 365 using custom Dataverse tables to support the case lifecycle. Configured model-driven forms and views to provide technicians with a dedicated interface for accessing, updating, and organizing support cases. Implemented Power Automate cloud flows to automate case routing and status notifications, reducing the need for manual communication. Extended standard platform functionality through Power Apps and custom JavaScript. The solution replaced the previous SharePoint-based workflow with a centralized application designed around the Help Desk's operational requirements.",
+        
         "features": [
-            "Full case lifecycle management",
-            "Custom Dataverse tables and relationships",
-            "Automated case routing",
-            "Automated status notifications",
-            "Document management",
-            "Reporting views",
-            "Centralized case records"
+            "Case lifecycle management from initial submission through resolution",
+            "Custom Dataverse tables and relationships for structured case records",
+            "Model-driven forms and views for managing and tracking support requests",
+            "Automated case routing and assignment through Power Automate",
+            "Automated email notifications for case creation and status changes",
+            "Centralized management of case-related documents and attachments",
+            "Custom reporting views for monitoring case activity and resolution status",
+            "Custom JavaScript extensions to support application-specific requirements"
         ],
 
-        "outcome": "Delivered an integrated case management solution combining structured data, business process automation, document management, and reporting.",
-
+        "outcome": "Replaced the Help Desk's SharePoint-based ticket management system with a centralized Dynamics 365 application. Technicians can now manage support requests, track case progress, access related documentation, and review case activity within a single interface. Automated case routing and status notifications reduce manual administrative tasks, while structured Dataverse records and reporting views provide greater visibility into Help Desk operations.",
+        
+        "improvements": "Future enhancements include automated case escalation based on priority, inactivity, and resolution deadlines to ensure unresolved support requests receive appropriate attention. An integrated knowledge base would allow technicians to document recurring issues, associate solutions with existing cases, and reference previous troubleshooting procedures. Duplicate case detection would help identify related or repeated support requests before additional records are created, reducing redundant work and improving the accuracy of case records.",
+        
         "technologies": [
             "Dynamics 365",
             "Dataverse",
             "Power Automate",
             "Power Apps",
-            "Azure",
             "JavaScript"
         ],
 
@@ -60,7 +61,7 @@
 
         "overview": "An enterprise canvas application developed to support university IT asset inventory and loaner device management. The application provides a centralized interface for tracking equipment, managing device checkouts, and accessing inventory information.",
 
-        "challenge": "The application needed to support an inventory exceeding 2,000 Dataverse records while providing reliable search and sorting. This required delegation-aware Power Fx patterns to prevent incomplete query results caused by non-delegable operations.",
+        "challenge": "The Client Services manager had been tracking inventory manually using an excel spreadsheet. A SharePoint list was used to update items from Intune, however, it would never track who actually had the item, just who logged in last. Loaners were tracked on a SharePoint list as well, but had no way of tracking conditions or bans.",
 
         "implementation": "The application was built using Microsoft Power Apps with Dataverse as its relational data source. Power Fx was used to implement application logic, configurable multi-column data grids, and delegable search and sorting patterns. Power Automate supported the broader solution.",
 
@@ -74,7 +75,9 @@
             "Generated PDF asset labels"
         ],
 
-        "outcome": "Delivered a centralized application combining inventory management, loaner device tracking, barcode scanning, and asset label generation.",
+        "outcome": "Delivered two dedicated canvas applications for IT asset inventory and loaner device management, both accessible alongside the existing case management system. The inventory application provides a centralized interface for searching, sorting, and filtering asset records by individual columns. Technicians can review device information, view the last recorded login, update device ownership, and generate printable asset labels with QR codes that link directly to device records.\n\nThe loaner application consolidates daily checkout operations into a single screen, with available actions determined by the borrower's eligibility and current loan status. Additional screens support borrower restriction management and operational reporting, including loaner availability, overdue devices, renewal rates, and average loan durations. Technicians can manage borrower restrictions, issue manual reminders, and restrict borrowing privileges directly from overdue loan records. Automated daily notifications remind borrowers of upcoming return dates and outstanding loans based on the number of days overdue.\n\nTogether, the applications provide the Help Desk with a centralized approach to asset tracking, equipment circulation, and borrower accountability while reducing manual follow-up and improving visibility into loaner operations.",
+        
+        "improvements":"Add recent activity to loaner checkout screen, including recent checkouts, returns, and overdue items.",
 
         "technologies": [
             "Power Apps",
@@ -83,8 +86,27 @@
             "Power Fx"
         ],
 
-        "cover_image": null,
-        "gallery": [],
+        "cover_image": "assets/images/projects/asset-loaner-management/loaner-checkout.png",
+
+        "gallery_disclaimer": "Screenshots have been sanitized to protect personal information, institutional records, and internal operational data. Screenshots are simply for visual demonstration purposes",
+
+        "gallery": [
+            {
+                "src": "assets/images/projects/asset-loaner-management/loaner-checkout.png",
+                "alt": "Loaner device management interface",
+                "caption": "Single-screen interface for device checkout, return, and renewal, with contextual action availability."
+            },
+            {
+                "src": "assets/images/projects/asset-loaner-management/loaner-statistics.png",
+                "alt": "Loaner management statistics dashboard",
+                "caption": "Operational dashboard displaying device availability, overdue loans, average loan duration, and renewal rates."
+            },
+            {
+                "src": "assets/images/projects/asset-loaner-management/borrower-management.png",
+                "alt": "Borrower restriction management interface",
+                "caption": "Administrative interface for applying, modifying, and removing borrower restrictions."
+            }
+        ],
         "github_url": null,
         "demo_url": null,
 
@@ -95,40 +117,52 @@
     {
         "id": "submission-review-workflow",
         "slug": "submission-review-workflow",
-        "title": "Multi-Step Submission & Review Workflow",
+        "title": "Research Proposal & Funding Management System",
         "category": "Professional",
         "organization": "University of South Carolina Upstate",
         "role": "Power Platform Developer",
         "status": "Developed",
 
-        "summary": "An end-to-end submission and approval workflow with document storage, stakeholder communication, structured SharePoint lists, and flow error handling.",
+        "summary": "A research proposal and funding management system that automates proposal submissions, conditional approval routing, committee evaluations, funding decisions, progress reporting, and document generation using Microsoft Forms, SharePoint, and Power Automate.",
 
-        "overview": "An automated submission and review solution designed to manage multi-stage approval processes. The workflow connects Microsoft Forms, SharePoint, and Power Automate to coordinate submissions, document storage, reviews, and stakeholder communication.",
+        "overview": "Developed a research proposal and funding management system for the university's Research Department to replace its existing manual review and approval process. The solution manages the research lifecycle from initial proposal submission through funding approval, progress reporting, and final reporting.\n\nThe system consists of multiple Power Automate cloud flows, Microsoft Forms, and interconnected SharePoint lists. It accommodates different research programs and their respective approval requirements while maintaining individual reviewer records, submission statuses, funding decisions, and supporting documentation.",
 
-        "challenge": "The process required coordinating multiple stages of review and approval while maintaining organized submission records, consistent communication, and reliable workflow execution.",
+        "challenge": "The Research Department previously managed research proposals, funding requests, committee evaluations, and supporting documentation through manual processes. Coordinating these activities required administrative oversight throughout each stage of the research lifecycle.\n\nDifferent research programs also required different approval paths. Some proposals could be evaluated directly by the research administrator, while others required independent evaluations from a review committee before a final funding decision could be made.\n\nThe department needed a system that could accommodate these variations, track individual reviewer progress, notify stakeholders when action was required, and maintain organized documentation of proposals, evaluations, funding decisions, and subsequent research reports.",
 
-        "implementation": "Microsoft Forms provides the submission interface, while structured SharePoint lists store submission information. Power Automate orchestrates the approval stages, document handling, stakeholder notifications, and error handling. Technical documentation supports ongoing maintenance and handoff.",
+        "responsibilities": "Worked directly with the Research Department to understand its existing processes, approval requirements, and documentation needs. Designed and developed the SharePoint list architecture, Microsoft Forms interfaces, and Power Automate cloud flows responsible for coordinating the research lifecycle.\n\nImplemented conditional approval routing, individual reviewer tracking, automated document generation, stakeholder notifications, and the administrative interface for recording final funding decisions. Produced technical documentation to support ongoing maintenance and project handoff.",
+
+        "implementation": "Proposal Submission & Initial Review\n\nResearchers submit proposals through Microsoft Forms, including supporting materials required by their selected research program. Power Automate processes the submission, creates the corresponding SharePoint record, generates a PDF of the proposal, and stores the document alongside uploaded materials in a dedicated folder. An initial approval is sent to the research administrator to verify that the proposal contains the necessary information before proceeding.\n\nConditional Approval Routing\n\nFollowing initial approval, the workflow evaluates the selected research program to determine the appropriate review path. Proposals that do not require committee evaluation return directly to the research administrator for a final funding decision. Proposals requiring committee evaluation enter a separate review process, with the main submission record updated to reflect its pending review status.\n\nCommittee Evaluation & Reviewer Tracking\n\nFor proposals requiring committee review, each assigned reviewer receives a personalized link to a Microsoft Forms evaluation. A separate SharePoint record is created for each reviewer to associate their evaluation with the original proposal and track their individual completion status. Reviewers submit ratings and written feedback, which are recorded against their corresponding review records.\n\nThe workflow monitors reviewer completion and notifies the research administrator once all assigned evaluations have been submitted. Committee responses are also generated into PDF documentation for administrative reference and recordkeeping.\n\nFinal Approval & Funding Allocation\n\nThe research administrator reviews the proposal and, where applicable, the completed committee evaluations. A custom action button within the SharePoint list initiates the final approval or denial process and allows the administrator to specify the approved funding amount. Power Automate communicates the decision to the researcher, along with relevant instructions and next steps.\n\nProgress & Final Reporting\n\nSeparate Power Automate flows process progress reports and final reports submitted through Microsoft Forms. Each report is converted into a PDF and stored with its supporting materials, maintaining an organized record of the research project beyond the initial funding decision.",
 
         "features": [
-            "Microsoft Forms submission interface",
-            "Multi-stage approval workflows",
-            "Structured SharePoint list architecture",
-            "Automated stakeholder notifications",
-            "Document storage and organization",
-            "Flow error handling",
-            "Technical documentation and project handoff"
+            "Automated research proposal and funding request intake through Microsoft Forms",
+            "Initial administrative review to verify proposal completeness",
+            "Conditional approval routing based on the selected research program",
+            "Personalized committee evaluation links for individual reviewers",
+            "Separate SharePoint records for proposal and reviewer tracking",
+            "Individual reviewer status tracking throughout the evaluation process",
+            "Automated monitoring of committee review completion",
+            "Administrative notifications when all assigned evaluations are complete",
+            "Centralized collection of reviewer ratings and written feedback",
+            "Custom SharePoint action for final approval, denial, and funding allocation",
+            "Automated communication of funding decisions and researcher instructions",
+            "PDF generation for research proposals, committee evaluations, progress reports, and final reports",
+            "Organized document storage for submissions and supporting materials",
+            "Dedicated workflows for research progress and final reporting",
+            "Flow error handling and technical handoff documentation"
         ],
 
-        "outcome": "Delivered an end-to-end automated submission and review process that connects data collection, approvals, document management, and stakeholder communication.",
+        "outcome": "Replaced the Research Department's manual proposal and funding approval process with an automated system that coordinates researchers, committee members, and research administration throughout the research lifecycle.\n\nThe research administrator can monitor proposal statuses, track outstanding committee evaluations, review completed assessments, and issue final funding decisions directly through SharePoint. Individual reviewer records provide visibility into committee participation without requiring the administrator to manually track responses.\n\nAutomated PDF generation and document storage establish an organized record of each research project, including the original proposal, supporting materials, committee evaluations, progress reports, and final reports. Researchers receive automated communication regarding funding decisions and subsequent instructions, reducing the need for routine administrative follow-up.\n\nThe solution accommodates multiple research programs within a shared workflow architecture while preserving their individual approval requirements.",
+
+        "improvements": "Future development could focus on reducing administrative intervention and improving visibility throughout the research lifecycle.\n\nIntroducing automated reminders and escalation rules for outstanding committee evaluations would help maintain review deadlines. Similar functionality could notify researchers of upcoming or overdue progress and final reports.\n\nMoving research program requirements, approval paths, committee assignments, and deadlines into a centralized configuration list would allow the department to accommodate new programs and changes to existing requirements without directly modifying Power Automate flows.\n\nA dedicated reporting dashboard could provide the research administrator with greater visibility into requested and approved funding amounts, remaining program budgets, proposal approval rates, and historical research activity.\n\nA researcher-facing portal could also provide access to submission statuses, funding decisions, reporting deadlines, and previously submitted documentation, reducing the need for direct inquiries to the Research Department.\n\nAdditional administrative controls for reviewer reassignment, proposal revisions, and workflow recovery would help accommodate changes and exceptions without restarting the entire submission process.",
 
         "technologies": [
             "Power Automate",
-            "SharePoint",
+            "SharePoint Online",
             "Microsoft Forms"
         ],
 
-        "cover_image": null,
-        "gallery": [],
+    
+
         "github_url": null,
         "demo_url": null,
 
@@ -136,59 +170,184 @@
         "published": true,
         "display_order": 3
     },
+
     {
-    "id": "book-tracker",
-    "slug": "book-tracker",
-    "title": "Shelf — Personal Book Tracker",
+        "id": "book-tracker",
+        "slug": "book-tracker",
+        "title": "Shelf — Personal Book Tracker",
+        "category": "Personal",
+        "organization": "Independent Project",
+        "role": "Frontend Developer",
+        "status": "Live",
+        "summary": "A responsive React application for discovering books, organizing personal reading collections, tracking reading progress, and maintaining personalized ratings and notes.",
+        "overview": "Shelf is a personal reading management application that combines book discovery with a customizable digital bookshelf. Users can search for books, build their own collection, and manage their reading activity through an interactive interface.",
+        "challenge": "The project explores how to build a personalized reading management experience with external API integration and persistent client-side storage, without requiring a backend or user authentication.",
+        "responsibilities": "Designed and developed the application interface, React components, application state, API integration, browser storage, and responsive styling.",
+        "implementation": "Built with React and Vite using a component-based architecture. React hooks manage application state and synchronize reading collections with browser localStorage. The Open Library API supplies book search results through debounced requests. Reusable components handle search, book cards, editing dialogs, and manual book entry. CSS variables support customizable light and dark themes.",
+        "features": [
+            "Book discovery through the Open Library API",
+            "Debounced autocomplete search",
+            "Personal digital bookshelf",
+            "Manual book entry with custom book information",
+            "Reading status filters and collection counts",
+            "Star ratings and personalized reading notes",
+            "Book editing and deletion with confirmation",
+            "Persistent browser storage",
+            "Light and dark themes",
+            "Responsive card-based interface"
+        ],
+        "outcome": "Developed and published a functional client-side reading management application that demonstrates independent frontend development, API integration, reusable React components, and persistent application state. The current version stores collections locally in the user's browser, with cross-device synchronization as a potential future enhancement.",
+        "technologies": [
+            "React",
+            "JavaScript",
+            "JSX",
+            "Vite",
+            "CSS",
+            "REST APIs",
+            "Open Library API",
+            "LocalStorage",
+            "Cloudflare"
+        ],
+        "cover_image": "assets/images/projects/book-tracker/bt_main.png",
+        "gallery": [
+            {
+                "src": "assets/images/projects/book-tracker/bt_main.png",
+                "alt": "Shelf personal book tracker main interface",
+                "caption": "Main application interface for discovering books, managing personal reading collections, and filtering books by reading status."
+            },
+            {
+                "src": "assets/images/projects/book-tracker/bt_popup.png",
+                "alt": "Shelf book details popup",
+                "caption": "Interactive book details interface for viewing book information, managing reading status, assigning personal ratings, and recording notes."
+            }
+        ],
+        "github_url": "https://github.com/gntorress/book-tracker-search",
+        "demo_url": "https://book-tracker-search.gntorress.workers.dev/",
+        "featured": true,
+        "published": true,
+        "display_order": 4
+    },
+
+{
+    "id": "silly-goose-bot",
+    "slug": "silly-goose-bot",
+    "title": "Silly Goose Bot | Discord Server Automation",
     "category": "Personal",
     "organization": "Independent Project",
-    "role": "Frontend Developer",
-    "status": "Live",
+    "role": "Software Developer",
+    "status": "Developed",
 
-    "summary": "A responsive React application for discovering books, organizing personal reading collections, tracking reading progress, and maintaining personalized ratings and notes.",
+    "summary": "A custom Python-based Discord bot that automates member role management, administrative notifications, and reusable server communications through asynchronous event handlers and slash commands.",
 
-    "overview": "Shelf is a personal reading management application that combines book discovery with a customizable digital bookshelf. Users can search for books, build their own collection, and manage their reading activity through an interactive interface.",
+    "overview": "Silly Goose Bot is a Discord bot developed for a private gaming community to simplify server administration without relying on multiple third-party bots. The application allows members to assign and remove their own gaming, platform, and community roles through message reactions while providing administrators with tools for publishing server information and receiving member feedback.\n\nThe bot uses discord.py to interact with the Discord API and is designed around configurable server settings, asynchronous event handling, and permission-based commands.",
 
-    "challenge": "The project explores how to build a personalized reading management experience with external API integration and persistent client-side storage, without requiring a backend or user authentication.",
+    "challenge": "Managing member roles, publishing server information, and monitoring community feedback required manual administrative work or the use of multiple third-party Discord bots. Existing bots often included functionality that was unnecessary for a small private community.\n\nThe goal was to develop a lightweight alternative tailored to the server's requirements while maintaining configurable behavior, appropriate permission checks, and straightforward maintenance.",
 
-    "responsibilities": "Designed and developed the application interface, React components, application state, API integration, browser storage, and responsive styling.",
+    "responsibilities": "Designed and developed the bot's Python architecture, Discord API integration, asynchronous event handlers, slash commands, role management logic, and configuration system. Implemented permission validation, administrative logging, exception handling, and reusable message templates. Created setup and customization documentation for adapting the bot to other Discord communities.",
 
-    "implementation": "Built with React and Vite using a component-based architecture. React hooks manage application state and synchronize reading collections with browser localStorage. The Open Library API supplies book search results through debounced requests. Reusable components handle search, book cards, editing dialogs, and manual book entry. CSS variables support customizable light and dark themes.",
+    "implementation": "Event-Driven Role Management\n\nThe bot uses asynchronous raw reaction event handlers to process reactions without depending on messages being present in the local message cache. Incoming events are validated against the configured server and designated reaction role messages before processing.\n\nA configurable dictionary maps Unicode and custom Discord emojis to server roles. When a member reacts to a designated message, the bot resolves the corresponding role and assigns it after validating its permissions and position within the server's role hierarchy. Role removal is handled through a separate event handler and can be enabled or disabled through configuration.\n\nSlash Commands & Reusable Content\n\nImplemented server-specific slash commands using the discord.py application command framework. The rules and welcome commands retrieve reusable message content from external UTF-8 text files, allowing server information to be updated without modifying the command logic. Command execution is restricted to members with the Manage Messages permission, with private responses provided for permission errors and missing message files.\n\nAdministrative Notifications\n\nA dedicated message event handler detects mentions of the bot and forwards the message content, sender information, channel context, and a direct message link to the configured server owner. This provides a straightforward mechanism for collecting suggestions and support requests.\n\nConfiguration & Error Handling\n\nBot credentials, server identifiers, monitored message identifiers, and optional notification channels are loaded from environment variables using python-dotenv. Required configuration values are validated during startup to prevent the bot from running with incomplete settings.\n\nPython's logging module provides configurable diagnostic output, while an optional Discord administration channel receives warnings and errors related to missing roles, insufficient permissions, and role assignment failures.",
 
     "features": [
-        "Book discovery through the Open Library API",
-        "Debounced autocomplete search",
-        "Personal digital bookshelf",
-        "Manual book entry with custom book information",
-        "Reading status filters and collection counts",
-        "Star ratings and personalized reading notes",
-        "Book editing and deletion with confirmation",
-        "Persistent browser storage",
-        "Light and dark themes",
-        "Responsive card-based interface"
+        "Self-service member role assignment through Discord message reactions",
+        "Support for multiple designated reaction role messages",
+        "Configurable emoji-to-role mappings for gaming platforms, games, and community roles",
+        "Automatic role removal when members remove their reactions",
+        "Raw reaction event handling independent of the message cache",
+        "Support for Unicode, custom, and animated Discord emojis",
+        "Role hierarchy and permission validation before modifying member roles",
+        "Server-specific slash command registration",
+        "Permission-restricted rules and welcome commands",
+        "Reusable message templates stored in external text files",
+        "Direct notifications to the server owner when the bot is mentioned",
+        "Environment-based credentials and server configuration",
+        "Startup validation for required configuration values",
+        "Optional administrative error logging through Discord channels",
+        "Configurable diagnostic logging and exception handling"
     ],
 
-    "outcome": "Developed and published a functional client-side reading management application that demonstrates independent frontend development, API integration, reusable React components, and persistent application state. The current version stores collections locally in the user's browser, with cross-device synchronization as a potential future enhancement.",
+    "outcome": "Developed a functional Discord bot tailored to the administrative needs of a private gaming community. Members can independently manage their gaming and platform roles, reducing the need for administrators to manually assign and remove roles.\n\nServer administrators can publish standardized rules and welcome messages through permission-restricted slash commands, while bot mentions provide a direct channel for communicating suggestions and support requests to the server owner.\n\nThe separation of environment configuration, role mappings, reusable message content, and event-handling logic makes the bot easier to maintain and adapt as the community's requirements change.",
+
+    "improvements": "Future development could focus on expanding administrative functionality and improving configuration management. Moving emoji-to-role mappings into an external configuration file or database would allow administrators to modify role assignments without editing the Python source code.\n\nIntroducing additional slash commands for frequently asked questions, help documentation, and community information would expand the bot's usefulness to members. Administrative commands could also support role configuration and diagnostic checks directly through Discord.\n\nAdditional improvements include separating commands and event handlers into dedicated modules, introducing persistent configuration storage, implementing automated tests for role management and configuration validation, and improving recovery from API failures and connectivity interruptions.\n\nA role synchronization process could also reconcile member roles with existing reactions following periods of downtime. Expanding the bot to support multiple independently configured servers would make it more adaptable beyond its original private community.",
 
     "technologies": [
-        "React",
-        "JavaScript",
-        "JSX",
-        "Vite",
-        "CSS",
-        "REST APIs",
-        "Open Library API",
-        "LocalStorage",
-        "Cloudflare"
+        "Python",
+        "discord.py",
+        "Discord API",
+        "python-dotenv",
+        "Asynchronous Programming",
+        "Event-Driven Architecture",
+        "Git",
+        "GitHub"
     ],
 
     "cover_image": null,
     "gallery": [],
-    "github_url": "https://github.com/gntorress/book-tracker-search",
-    "demo_url": "https://book-tracker-search.gntorress.workers.dev/",
+    "github_url": "https://github.com/gntorress/Silly-Goose-Bot-NEW",
+    "demo_url": null,
 
-    "featured": true,
+    "featured": false,
     "published": true,
-    "display_order": 4
+    "display_order": 5
+},
+{
+    "id": "emotion-detection",
+    "slug": "emotion-detection",
+    "title": "Multimodal Emotion Detection Using Speech & Facial Expressions",
+    "category": "Academic",
+    "organization": "University of South Carolina Upstate",
+    "role": "Machine Learning Developer & Researcher",
+    "status": "Developed",
+
+    "summary": "An experimental machine learning project exploring emotion classification through facial expression recognition and speech analysis using Python, TensorFlow, OpenCV, and librosa.",
+
+    "overview": "Developed as a Computer Science senior seminar project, this application explores how machine learning can be used to identify emotions through visual and auditory information. The project uses facial expressions and speech extracted from video content to investigate two different approaches to emotion classification.\n\nSeparate deep learning models were developed for facial expression recognition and speech emotion recognition. The project encompasses data preprocessing, feature extraction, model training, evaluation, and emotion prediction across image, audio, and video inputs.",
+
+    "challenge": "Human emotions are expressed through multiple forms of communication, including facial expressions, vocal tone, and speech patterns. Developing a system capable of analyzing these signals requires different preprocessing techniques and model architectures for visual and auditory data.\n\nThe project required preparing consistent training data, extracting meaningful features from images and audio recordings, and establishing a common set of emotion labels across both datasets. Additional challenges included variations in facial expressions, lighting conditions, speech patterns, audio quality, and the potential for model overfitting.\n\nAs my first machine learning project, the research also required developing an understanding of neural network architectures, training strategies, and model evaluation.",
+
+    "responsibilities": "Researched machine learning approaches to facial expression and speech emotion recognition. Developed the Python preprocessing pipeline, prepared training datasets, implemented neural network architectures, and configured model training procedures.\n\nWorked with image processing, audio feature extraction, emotion label encoding, and prediction logic to support emotion classification across multiple input formats. Documented the research approach, technical implementation, limitations, and opportunities for further experimentation.",
+
+    "implementation": "Image Processing & Facial Expression Recognition\n\nFacial image data was processed using OpenCV, with images resized to a consistent resolution and normalized before being supplied to the neural network. Data augmentation was used during training to introduce variation into the image dataset.\n\nThe facial expression recognition model was developed using a VGG16-based convolutional neural network architecture to extract visual features associated with different emotion classifications.\n\nAudio Processing & Speech Emotion Recognition\n\nAudio recordings were processed using librosa to extract Mel-frequency cepstral coefficients (MFCCs), which represent characteristics of the audio signal relevant to speech analysis. Feature sequences were padded or truncated to maintain consistent input dimensions across recordings of different lengths.\n\nA stacked Long Short-Term Memory (LSTM) neural network was implemented to analyze sequential audio features and classify emotions based on speech characteristics.\n\nDataset Preparation & Model Training\n\nThe image and audio datasets were filtered to establish a consistent set of emotion categories. Label encoding was used to convert categorical emotion labels into numerical representations suitable for model training.\n\nTensorFlow and Keras were used to develop and train both neural networks. Training procedures incorporated techniques such as early stopping, model checkpointing, and learning rate adjustment to monitor model performance and address overfitting.\n\nEmotion Prediction\n\nPrediction functionality was developed to process image, audio, and video inputs. Video analysis uses selected frames and audio information to examine visual and auditory indicators of emotion. The separate models provide emotion classifications based on their respective input types.",
+
+    "features": [
+        "Facial expression recognition using a VGG16-based convolutional neural network",
+        "Speech emotion recognition using stacked LSTM neural networks",
+        "Image preprocessing and normalization through OpenCV",
+        "Audio feature extraction using Mel-frequency cepstral coefficients",
+        "Consistent emotion label encoding across image and audio datasets",
+        "Image data augmentation for model training",
+        "Audio sequence padding and truncation for consistent model inputs",
+        "Model training and evaluation using TensorFlow and Keras",
+        "Early stopping and model checkpointing",
+        "Learning rate adjustment during model training",
+        "Emotion prediction from image, audio, and video inputs",
+        "Independent visual and auditory emotion classification"
+    ],
+
+    "outcome": "Developed an experimental emotion classification pipeline capable of processing facial images, speech recordings, and video content through separate deep learning models.\n\nThe project provided practical experience in preparing machine learning datasets, extracting visual and auditory features, implementing neural network architectures, training models, and evaluating their limitations.\n\nThe research also highlighted the complexity of emotion recognition, particularly the variability of human expression and the challenges associated with interpreting emotions from individual visual or auditory signals. The application serves as an academic exploration of machine learning rather than a definitive method for determining a person's emotional state.",
+
+    "improvements": "Future development could focus on expanding the training datasets to include greater variation in facial expressions, recording conditions, speech patterns, and demographic representation. Additional preprocessing techniques could improve consistency across different lighting conditions, background noise levels, and video quality.\n\nThe current visual and auditory models could be extended through a multimodal fusion architecture that combines their predictions into a unified classification. Comparing alternative neural network architectures and conducting more extensive model evaluation could provide greater insight into their respective strengths and limitations.\n\nAdditional improvements include introducing continuous video analysis, developing a user interface for uploading and analyzing media files, visualizing classification confidence, and implementing more comprehensive evaluation metrics. Further research into dataset bias, privacy, consent, and the reliability of automated emotion classification would also be important before considering practical applications.",
+
+    "technologies": [
+        "Python",
+        "TensorFlow",
+        "Keras",
+        "OpenCV",
+        "librosa",
+        "VGG16",
+        "CNN",
+        "LSTM",
+        "Machine Learning",
+        "Computer Vision",
+        "Audio Processing"
+    ],
+
+    "cover_image": null,
+    "gallery": [],
+    "github_url": "https://github.com/gntorress/senior-sem",
+    "demo_url": null,
+
+    "featured": false,
+    "published": true,
+    "display_order": 6
 }
 ]
